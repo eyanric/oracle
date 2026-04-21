@@ -1,0 +1,4521 @@
+{
+  "optimal": {
+    "main_skill": "",
+    "support_gems": [],
+    "items_by_slot": {
+      "BodyArmour": {
+        "name": "Kaom's Heart",
+        "adoption": 1.0
+      },
+      "Gloves": {
+        "name": "Leviathan Gauntlets (rare)",
+        "adoption": 1.0
+      },
+      "Boots": {
+        "name": "Leviathan Greaves (rare)",
+        "adoption": 1.0
+      },
+      "Weapon": {
+        "name": "Nebulis",
+        "adoption": 0.667
+      },
+      "Offhand": {
+        "name": "Foulborn Rathpith Globe",
+        "adoption": 1.0
+      },
+      "Ring": {
+        "name": "Manifold Ring (rare)",
+        "adoption": 0.667
+      },
+      "Ring2": {
+        "name": "Kalandra's Touch",
+        "adoption": 0.667
+      },
+      "Amulet": {
+        "name": "Defiance of Destiny",
+        "adoption": 1.0
+      },
+      "Belt": {
+        "name": "Mageblood",
+        "adoption": 1.0
+      },
+      "Flask1": {
+        "name": "Cinderswallow Urn",
+        "adoption": 0.667
+      }
+    },
+    "keystones": [],
+    "ascendancy": [],
+    "passive_nodes_count": 130,
+    "craft_priorities": {
+      "Ring": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 4",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 67",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1 Prefix Modifier allowed",
+          "display": "+1 Prefix Modifier allowed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# Suffix Modifiers allowed",
+          "display": "-2 Suffix Modifiers allowed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicit Modifiers Cannot Be Changed",
+          "display": "Implicit Modifiers Cannot Be Changed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Prefix Modifier magnitudes",
+          "display": "50% increased Prefix Modifier magnitudes",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to maximum Life",
+          "display": "+380 to maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: c7#1d6#0c6d8#5c5f8f4cd8ad0a56ff67df0b52ba3c0#3ff3f1#4bc2#",
+          "display": "Unique ID: c781d680c6d8463045c5f8f4cd8ad0a56ff67df0b52ba3c05273ff3f1564bc26",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+30% to Damage over Time Multiplier",
+          "display": "+30% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+8# to maximum Energy Shield",
+          "display": "+88 to maximum Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Rarity of Items found",
+          "display": "95% increased Rarity of Items found",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Adds # to # Fire Damage",
+          "display": "Adds 37 to 51 Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Adds # to # Cold Damage",
+          "display": "Adds 34 to 54 Cold Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: cd4#7d8f67c8#0f75f9#1b6#4c5#2dea1fb59f9#1bbf2#",
+          "display": "Unique ID: cd45839477d8f67c810f75f9595341b60464c584532dea1fb59f991bbf227623",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+27% to Damage over Time Multiplier",
+          "display": "+27% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# to maximum Energy Shield",
+          "display": "-1 to maximum Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# to maximum Mana",
+          "display": "-122 to maximum Mana",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Damage",
+          "display": "45% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: af2a9daed16fa6fdf92c03e0#0d2b0#8d8#8e8db0#0caecc4#5be1ae44cc",
+          "display": "Unique ID: af2a9daed16fa6fdf92c03e080d2b0728d86598e8db0870caecc415be1ae44cc",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Reflects opposite Ring",
+          "display": "Reflects opposite Ring",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "BodyArmour": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 1030",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 0.7098",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Has no Sockets",
+          "display": "Has no Sockets",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+1180 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #8bc4#7b1bde1#0b1#7c3#6be10b34fab5f02c5#4b4f78bf0f3",
+          "display": "Unique ID: 48bc407b1bde1120b14807242557c367056be10b34fab5f02c5404b4f78bf0f3",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9dcd17a56a4fb1#8fdf7eeca66b7ec76e7a6#2b59e1a86db8#5bb6d7#6c",
+          "display": "Unique ID: 9dcd17a56a4fb1898fdf7eeca66b7ec76e7a6672b59e1a86db825bb6d752936c",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #0e4#3ed79d5#5b4efaa4a40f25f3#8ecbbf7#5dbcb0#7d0e6#7e8f6#",
+          "display": "Unique ID: 1045090e433ed79d565b4efaa4a40f25f348ecbbf7385dbcb087d0e6467e8f62",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Ring2": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Reflects opposite Ring",
+          "display": "Reflects opposite Ring",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: bbb3#8ea4#0a0#2c0e8#1beec62b9b2#2a4b3#8ff6#0a3#2c8#",
+          "display": "Unique ID: bbb3478ea4530a072c0e8027281beec62b9b232a4b3078ff620a392c83666553",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: f2dcbb03bc8#7ea5bdb49e0#3dfac1a8#8b1c0b81cf0a7#6d1",
+          "display": "Unique ID: f2dcbb03bc82737ea5bdb49e0303dfac1a838b1c0b81cf0a73043014600016d1",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: bcf4b3#6f40f3a1d3aeedb7#5c66fb1fc14d3de30c0a3#0f26a28bc1#",
+          "display": "Unique ID: bcf4b306f40f3a1d3aeedb75516035c66fb1fc14d3de30c0a3810f26a28bc151",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 64",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1 Prefix Modifier allowed",
+          "display": "+1 Prefix Modifier allowed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# Suffix Modifiers allowed",
+          "display": "-2 Suffix Modifiers allowed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicit Modifiers Cannot Be Changed",
+          "display": "Implicit Modifiers Cannot Be Changed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Prefix Modifier magnitudes",
+          "display": "50% increased Prefix Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+31% to Damage over Time Multiplier",
+          "display": "+31% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Adds # to # Cold Damage to Attacks against you",
+          "display": "Adds 3 to 6 Cold Damage to Attacks against you",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to maximum Life",
+          "display": "+392 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% reduced Rarity of Items found",
+          "display": "49% reduced Rarity of Items found",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Damage",
+          "display": "52% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Boots": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 496",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 84",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+129 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "9% increased Life Regeneration rate",
+          "display": "9% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+5# to Intelligence",
+          "display": "+56 to Intelligence",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Life Regeneration rate",
+          "display": "20% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+32% to Chaos Resistance",
+          "display": "+32% to Chaos Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Movement Speed",
+          "display": "30% increased Movement Speed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Avoid being Chilled",
+          "display": "100% chance to Avoid being Chilled",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Avoid being Frozen",
+          "display": "100% chance to Avoid being Frozen",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "+2% to maximum Fire Resistance",
+          "display": "+2% to maximum Fire Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased Life Regeneration rate",
+          "display": "21% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: af0c8#5ef0#6a3#5e4#1de5ce6#3fe1#9a9e5e2#9f0",
+          "display": "Unique ID: af0c82155ef006a33765e470289271de5ce606483fe1996919a9e5e2922689f0",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1% to maximum Fire Resistance",
+          "display": "+1% to maximum Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 2b0#5c4d6#8d2#1efb7#6bb7d6#3d6#6b0#9bd0e",
+          "display": "Unique ID: 2b08350495c4d628d20341efb74866bb7d65285144433d616b0202783239bd0e",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: c8f8#7b0fe91da9e9c76dc2a8a4#1e49a4c3#6f95abaafed4#4bd0#",
+          "display": "Unique ID: c8f8347b0fe91da9e9c76dc2a8a441e49a4c356f95abaafed4074bd058592986",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to Armour",
+          "display": "+37 to Armour",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+48% to Fire Resistance",
+          "display": "+48% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Movement Speed",
+          "display": "35% increased Movement Speed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Fire and Chaos Resistances",
+          "display": "+15% to Fire and Chaos Resistances",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Gloves": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 751",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 0.9441",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 84",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Has # Abyssal Socket",
+          "display": "Has 1 Abyssal Socket",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+121 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Ignites you inflict spread to other Enemies within # metres",
+          "display": "Ignites you inflict spread to other Enemies within 1.4 metres",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Area of Effect",
+          "display": "12% increased Area of Effect",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#1% increased Life Regeneration rate",
+          "display": "21% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: fb6#9a3fc5ae9#0cfbe17ad15b3e2ea2b2b6b1#3de32d8#3a5cd5e4#",
+          "display": "Unique ID: fb629a3fc5ae940cfbe17ad15b3e2ea2b2b6b16583de32d893a5cd5e47214842",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% of Physical Damage Converted to Fire Damage",
+          "display": "20% of Physical Damage Converted to Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Armour",
+          "display": "42% increased Armour",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Life Regeneration rate",
+          "display": "20% increased Life Regeneration rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+33% to Chaos Resistance",
+          "display": "+33% to Chaos Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% increased Stun and Block Recovery",
+          "display": "16% increased Stun and Block Recovery",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Area Damage",
+          "display": "15% increased Area Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: a8e7b8a41e6#1ac4#9a7#6c2#8d9#5e7acfb55c6c5#1b1c16c6b6b4",
+          "display": "Unique ID: a8e7b8a41e63601ac45249a75076c241178d955e7acfb55c6c551b1c16c6b6b4",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "3% increased Damage per # Strength",
+          "display": "3% increased Damage per 100 Strength",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+35% to Chaos Resistance",
+          "display": "+35% to Chaos Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% increased Area of Effect",
+          "display": "16% increased Area of Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#7% increased Area Damage",
+          "display": "17% increased Area Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Damage during any Flask Effect",
+          "display": "28% increased Damage during any Flask Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: #0febe1af2af3ef2#7ec6a0#1ef7#3fbdf6c0#2f9fb3a0#8b0b",
+          "display": "Unique ID: 254070febe1af2af3ef29267ec6a051ef744853fbdf6c06602f9fb3a01828b0b",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Inflict Fire Exposure on Hit, applying -#1% to Fire Resistance",
+          "display": "Inflict Fire Exposure on Hit, applying -11% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+18% to Fire Damage over Time Multiplier",
+          "display": "+18% to Fire Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Belt": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 8",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Magic Utility Flasks cannot be Used",
+          "display": "Magic Utility Flasks cannot be Used",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Leftmost # Magic Utility Flasks constantly apply their Flask Effects to you",
+          "display": "Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Magic Utility Flask Effects cannot be removed",
+          "display": "Magic Utility Flask Effects cannot be removed",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+4# to Strength",
+          "display": "+42 to Strength",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Fire Resistance",
+          "display": "+25% to Fire Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+22% to Cold Resistance",
+          "display": "+22% to Cold Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #7cd9#9e5#0b8e6#6c3#1bc5f1bf0d90f1#5f6#4f83c5b2#1c8",
+          "display": "Unique ID: 399457cd9329e5480b8e626c341bc5f1bf0d90f12145f63926054f83c5b201c8",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+6# to Dexterity",
+          "display": "+60 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9e6d9#6b0#1d0#0c1#3e4#4a9#5a6e3bff6#8af12c1",
+          "display": "Unique ID: 9e6d969106b061d000c1113e41904a9224495a6e3bff68228955008908af12c1",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+5# to Dexterity",
+          "display": "+57 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+23% to Fire Resistance",
+          "display": "+23% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Cold Resistance",
+          "display": "+25% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #1da7bb28e26cf3#5f9#7a9#2ce5#8f85e0e0a40e4e5#",
+          "display": "Unique ID: 4280698981da7bb28e26cf355f9847a9253622ce5044188f85e0e0a40e4e5738",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+2# to Strength",
+          "display": "+27 to Strength",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to Dexterity",
+          "display": "+31 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Amulet": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Allocates Blood Drinker",
+          "display": "Allocates Blood Drinker",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gain #4% of Missing Unreserved Life before being Hit by an Enemy",
+          "display": "Gain 24% of Missing Unreserved Life before being Hit by an Enemy",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: b4fc8ed81ce1#9c02b41b7#4a8#1ef0#1b7e8f9#4ba5#9d5#5c8",
+          "display": "Unique ID: b4fc8ed81ce10879c02b41b7394a846277061ef071b7e8f9334ba5169d5295c8",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Mana Regeneration Rate",
+          "display": "32% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+9# to maximum Life",
+          "display": "+90 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Fire Resistance",
+          "display": "+15% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+38% to Cold Resistance",
+          "display": "+38% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Lightning Resistance",
+          "display": "+15% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #7d5#8b4#9ceefd48d7#3ad1f1#0dc9d1f81b4c7c2f73f5#5cdbb3#",
+          "display": "Unique ID: 6287d538b4429ceefd48d7503ad1f14960dc9d1f81b4c7c2f73f54715cdbb382",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Mana Regeneration Rate",
+          "display": "28% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+8# to maximum Life",
+          "display": "+88 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+21% to Fire Resistance",
+          "display": "+21% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+37% to Cold Resistance",
+          "display": "+37% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+14% to Lightning Resistance",
+          "display": "+14% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: ce2aaf4#2ad01a9#8dd06d1#7d2d8#9c82af6#6e31e48aa6a21cea8#",
+          "display": "Unique ID: ce2aaf422ad01a90338dd06d101867d2d8349c82af6286e31e48aa6a21cea868",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Mana Regeneration Rate",
+          "display": "34% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+6# to maximum Life",
+          "display": "+64 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+9% to Fire Resistance",
+          "display": "+9% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+27% to Cold Resistance",
+          "display": "+27% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+35% to Lightning Resistance",
+          "display": "+35% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Gain #6% of Missing Unreserved Life before being Hit by an Enemy",
+          "display": "Gain 26% of Missing Unreserved Life before being Hit by an Enemy",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Weapon": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 5",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% increased Cast Speed",
+          "display": "19% increased Cast Speed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Elemental Damage per 1% Fire, Cold, or Lightning Resistance above #5%",
+          "display": "10% increased Elemental Damage per 1% Fire, Cold, or Lightning Resistance above 75%",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Quality does not increase Physical Damage",
+          "display": "Quality does not increase Physical Damage",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Grants 1% increased Area of Effect per 4% Quality",
+          "display": "Grants 1% increased Area of Effect per 4% Quality",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#0% increased Fire Damage",
+          "display": "10% increased Fire Damage",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: #5df5bb4#5d2#7a06ee90df4c68d54ad4d5#0f9#1bc5f4b0ec",
+          "display": "Unique ID: 55df5bb46602985d297a06ee90df4c68d54ad4d5360f90461232671bc5f4b0ec",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Cold Damage over Time Multiplier",
+          "display": "+25% to Cold Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies you Kill have a #1% chance to Explode, dealing a tenth of their maximum Life as Physical Damage",
+          "display": "Enemies you Kill have a 31% chance to Explode, dealing a tenth of their maximum Life as Physical Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Attacks with this Weapon Penetrate 6% Elemental Resistances",
+          "display": "Attacks with this Weapon Penetrate 6% Elemental Resistances",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Implicit Modifier magnitudes",
+          "display": "110% increased Implicit Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #4bc3ceb46e0#3c9#5fff52b6#2e8ef8ba0b8faf3c04d7#3d2#6b2e",
+          "display": "Unique ID: 334bc3ceb46e04864493c9435fff52b6682e8ef8ba0b8faf3c04d763d2526b2e",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Damage",
+          "display": "48% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Fire Damage",
+          "display": "65% increased Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Chaos Damage",
+          "display": "52% increased Chaos Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% increased Implicit Modifier magnitudes",
+          "display": "119% increased Implicit Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9e54cf4#1bb4f84ca41bbb9b7fc7cd10c0#5fcac2#5c4aa7a21ede5b9",
+          "display": "Unique ID: 9e54cf46542101bb4f84ca41bbb9b7fc7cd10c06005fcac205c4aa7a21ede5b9",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Elemental Damage",
+          "display": "40% increased Elemental Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+26% to Damage over Time Multiplier",
+          "display": "+26% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased Spell Damage",
+          "display": "21% increased Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+38% to Fire Damage over Time Multiplier",
+          "display": "+38% to Fire Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Mana",
+          "display": "+110 to maximum Mana",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Ignite",
+          "display": "20% chance to Ignite",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Offhand": [
+        {
+          "mod": "Energy Shield: #",
+          "display": "Energy Shield: 253",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "EnergyShieldBasePercentile: #",
+          "display": "EnergyShieldBasePercentile: 0.9946",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Sacrifice #0% of your Life when you Use or Trigger a Spell Skill",
+          "display": "Sacrifice 10% of your Life when you Use or Trigger a Spell Skill",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased maximum Life",
+          "display": "10% increased maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "5% increased Spell Damage per # Player Maximum Life",
+          "display": "5% increased Spell Damage per 100 Player Maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: cf1dcefa7a1a33f83f2#5a6d41b21b4#3e7#7d3#0d3#4af6d3ca9",
+          "display": "Unique ID: cf1dcefa7a1a33f83f25845a6d41b21b443e707d3504990d38344444af6d3ca9",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#7% Chance to Block Spell Damage",
+          "display": "17% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Energy Shield",
+          "display": "174% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased maximum Life",
+          "display": "11% increased maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "6% increased Spell Damage per # Player Maximum Life",
+          "display": "6% increased Spell Damage per 100 Player Maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 3d7#8e8#0cbd76fff2#8f3dccbafcaff0d7bd4#4ec1e5aa2#9f",
+          "display": "Unique ID: 3d780295278e81940cbd76fff2848f3dccbafcaff0d7bd4914ec1e5aa228969f",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% Chance to Block Spell Damage",
+          "display": "12% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Energy Shield",
+          "display": "122% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #1aeae3d29dedd6dbc73c5#7f99b1fb58bfc97a3fd8#8daf9#0b30f1a0",
+          "display": "Unique ID: 691aeae3d29dedd6dbc73c51227f99b1fb58bfc97a3fd858daf939420b30f1a0",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#3% Chance to Block Spell Damage",
+          "display": "13% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Energy Shield",
+          "display": "160% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask1": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 27",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Used when Charges reach full",
+          "display": "Used when Charges reach full",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "+1# to Maximum Charges",
+          "display": "+16 to Maximum Charges",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recharges # Charges when you Consume an Ignited corpse",
+          "display": "Recharges 5 Charges when you Consume an Ignited corpse",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect have Malediction",
+          "display": "Enemies Ignited by you during Effect have Malediction",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 0ef3dfa4#5c8c0f9#3d92ffd4b0d5f80b09c5#8fa6#9e0#5c5#1d6f3#",
+          "display": "Unique ID: 0ef3dfa405c8c0f924173d92ffd4b0d5f80b09c588fa629e075085c501d6f304",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect take #0% increased Damage",
+          "display": "Enemies Ignited by you during Effect take 10% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recover 2% of Life when you Kill an Enemy during Effect",
+          "display": "Recover 2% of Life when you Kill an Enemy during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: b60e2#2ff4#5e8ae2#5b7ab73ea6#6d7#0d2c9f7#9fc3#3af1#9c01c0e6",
+          "display": "Unique ID: b60e272ff4675e8ae2565b7ab73ea6596d710d2c9f739fc353af16099c01c0e6",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect take 8% increased Damage",
+          "display": "Enemies Ignited by you during Effect take 8% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recover 3% of Life when you Kill an Enemy during Effect",
+          "display": "Recover 3% of Life when you Kill an Enemy during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #9b8#8e9#1bec7a7fe4#2d7#6d30f3#2c5#6f4ed80a1f3#",
+          "display": "Unique ID: 42588949b848e935566771bec7a7fe442d726d30f3892c546f4ed80a1f376029",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Charge Recovery",
+          "display": "22% increased Charge Recovery",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies you Kill during Effect have a #9% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+          "display": "Enemies you Kill during Effect have a 29% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask5": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 48",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Regenerate 3% of Life per second during Effect",
+          "display": "Regenerate 3% of Life per second during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#6% reduced Duration",
+          "display": "36% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% reduced Duration",
+          "display": "29% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#3% reduced Duration",
+          "display": "33% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask4": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 57",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#4% reduced Duration",
+          "display": "34% reduced Duration",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% reduced Duration",
+          "display": "35% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% additional Elemental Resistances during Effect",
+          "display": "20% additional Elemental Resistances during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Armour during Effect",
+          "display": "60% increased Armour during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask3": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#3% reduced Duration",
+          "display": "33% reduced Duration",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Movement Speed during Effect",
+          "display": "14% increased Movement Speed during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% chance to Avoid being Shocked during Effect",
+          "display": "55% chance to Avoid being Shocked during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% reduced Duration",
+          "display": "25% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask2": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 67",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#4% reduced Duration",
+          "display": "34% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Armour during Effect",
+          "display": "60% increased Armour during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% reduced Duration",
+          "display": "32% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% reduced Duration",
+          "display": "26% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Movement Speed during Effect",
+          "display": "14% increased Movement Speed during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ]
+    },
+    "expected_survivability": {
+      "life": 10470,
+      "energy_shield": 914,
+      "armour": 0,
+      "evasion": 0,
+      "effective_hp": 28375
+    },
+    "expected_dps": {
+      "total_dps": 4444722.375678595,
+      "main_skill": ""
+    },
+    "expected_economy": {
+      "total_cost_chaos": 47286,
+      "tier": "mirror"
+    },
+    "rationale": [
+      "High-adoption uniques: Kaom's Heart in BodyArmour, Leviathan Gauntlets (rare) in Gloves, Leviathan Greaves (rare) in Boots.",
+      "130 passive nodes taken by \u226550% of top-quartile builds form the consensus tree skeleton.",
+      "Median build cost: 47,286c (mirror tier)."
+    ],
+    "based_on_builds": 3
+  },
+  "population": {
+    "count": 15,
+    "mean_life": 10470.466666666667,
+    "median_life": 8230,
+    "mean_es": 914.2,
+    "mean_ehp": 28375.54074,
+    "mean_dps": 4444722.375678595,
+    "median_dps": 1435143.5236863,
+    "mean_cost_chaos": 44631.53333333333,
+    "median_cost_chaos": 47286,
+    "top_skills": [],
+    "top_ascendancy_nodes": [],
+    "top_items_by_slot": {
+      "BodyArmour": [
+        [
+          "Cloak of Flame",
+          0.4
+        ],
+        [
+          "Kaom's Heart",
+          0.3333333333333333
+        ],
+        [
+          "Doppelganger Guise",
+          0.06666666666666667
+        ],
+        [
+          "Carcass Jack",
+          0.06666666666666667
+        ],
+        [
+          "Dialla's Malefaction",
+          0.06666666666666667
+        ]
+      ],
+      "Boots": [
+        [
+          "Annihilation's Approach",
+          0.3333333333333333
+        ]
+      ],
+      "Weapon": [
+        [
+          "Nebulis",
+          0.8
+        ],
+        [
+          "The Fulcrum",
+          0.06666666666666667
+        ]
+      ],
+      "Offhand": [
+        [
+          "Foulborn Rathpith Globe",
+          0.3333333333333333
+        ],
+        [
+          "Svalinn",
+          0.2
+        ],
+        [
+          "Dawnbreaker",
+          0.06666666666666667
+        ]
+      ],
+      "Ring": [
+        [
+          "Kalandra's Touch",
+          0.06666666666666667
+        ],
+        [
+          "Berek's Respite",
+          0.06666666666666667
+        ],
+        [
+          "Valyrium",
+          0.06666666666666667
+        ]
+      ],
+      "Ring2": [
+        [
+          "Kalandra's Touch",
+          0.4666666666666667
+        ],
+        [
+          "Death Rush",
+          0.06666666666666667
+        ],
+        [
+          "The Hateful Accuser",
+          0.06666666666666667
+        ]
+      ],
+      "Amulet": [
+        [
+          "Defiance of Destiny",
+          0.3333333333333333
+        ],
+        [
+          "Ashes of the Stars",
+          0.06666666666666667
+        ]
+      ],
+      "Belt": [
+        [
+          "Mageblood",
+          0.6666666666666666
+        ],
+        [
+          "Immortal Flesh",
+          0.13333333333333333
+        ],
+        [
+          "Foulborn Mageblood",
+          0.13333333333333333
+        ]
+      ],
+      "Flask1": [
+        [
+          "Cinderswallow Urn",
+          0.3333333333333333
+        ],
+        [
+          "Wine of the Prophet",
+          0.13333333333333333
+        ],
+        [
+          "Oriath's End",
+          0.06666666666666667
+        ],
+        [
+          "Rumi's Concoction",
+          0.06666666666666667
+        ],
+        [
+          "Progenesis",
+          0.06666666666666667
+        ]
+      ],
+      "Flask3": [
+        [
+          "Progenesis",
+          0.06666666666666667
+        ]
+      ],
+      "Flask5": [
+        [
+          "Cinderswallow Urn",
+          0.06666666666666667
+        ]
+      ]
+    },
+    "top_rare_bases_by_slot": {
+      "Gloves": [
+        [
+          "Leviathan Gauntlets",
+          1.0
+        ]
+      ],
+      "Boots": [
+        [
+          "Leviathan Greaves",
+          1.0
+        ]
+      ],
+      "Weapon": [
+        [
+          "Void Sceptre",
+          0.3333333333333333
+        ]
+      ],
+      "Ring": [
+        [
+          "Manifold Ring",
+          0.6666666666666666
+        ]
+      ],
+      "Ring2": [
+        [
+          "Manifold Ring",
+          0.3333333333333333
+        ]
+      ],
+      "Flask2": [
+        [
+          "Unique ID: ffb6c01a14559e67ba04017720fefd0d374bf5df5d179aeede05c4fb486483cc",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: 8aa686f84b14050e0657070688065ca64b2a7c39b3769602a521271ed8cf2239",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: 7f8f7eb5b862bf62651f4d34ee360f4e61fc4703c341c187800adb5ccfdac95d",
+          0.3333333333333333
+        ]
+      ],
+      "Flask3": [
+        [
+          "Unique ID: 1198253215f20163eb4c69dc376171aaf5f2a42ba942891a126e7fbe41bf634e",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: f94f3aca76face5fedb2615d7936c92cf4a426de70f55ad545e6f0ba0f0aa95c",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: 4dc6c703e95ae92836ad8c8e51f118642520b746145f4e15ce98a00e180de4c4",
+          0.3333333333333333
+        ]
+      ],
+      "Flask4": [
+        [
+          "Unique ID: a450c504006ff36eba63808ef29e1549d91d050ebcce6be6a12ab078ea03f5fd",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: a458e994a6dceb5ca537321b9f4d8fb36065d392b5b21a82df589e255dd10eca",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: 29136d836d26ca7afe6f7e44398a16f754a7659cb14a94a3b204c3e548122f88",
+          0.3333333333333333
+        ]
+      ],
+      "Flask5": [
+        [
+          "Unique ID: 9098f5b5b5a44c34788d69654faefaaefef045263c21d77e1c443795175a1efd",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: ca5f84bcde052518a98441c6e3fc113a1c8a7693e41c9f1aa11515f2a895bcd6",
+          0.3333333333333333
+        ],
+        [
+          "Unique ID: 3491126aaae6fc38aab531f5ba0bb5a6948ab369500ef6ff363ca795d7dcc309",
+          0.3333333333333333
+        ]
+      ]
+    },
+    "top_mods_by_slot": {
+      "Ring": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 4",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 67",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1 Prefix Modifier allowed",
+          "display": "+1 Prefix Modifier allowed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# Suffix Modifiers allowed",
+          "display": "-2 Suffix Modifiers allowed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicit Modifiers Cannot Be Changed",
+          "display": "Implicit Modifiers Cannot Be Changed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Prefix Modifier magnitudes",
+          "display": "50% increased Prefix Modifier magnitudes",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to maximum Life",
+          "display": "+380 to maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: c7#1d6#0c6d8#5c5f8f4cd8ad0a56ff67df0b52ba3c0#3ff3f1#4bc2#",
+          "display": "Unique ID: c781d680c6d8463045c5f8f4cd8ad0a56ff67df0b52ba3c05273ff3f1564bc26",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+30% to Damage over Time Multiplier",
+          "display": "+30% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+8# to maximum Energy Shield",
+          "display": "+88 to maximum Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Rarity of Items found",
+          "display": "95% increased Rarity of Items found",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Adds # to # Fire Damage",
+          "display": "Adds 37 to 51 Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Adds # to # Cold Damage",
+          "display": "Adds 34 to 54 Cold Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: cd4#7d8f67c8#0f75f9#1b6#4c5#2dea1fb59f9#1bbf2#",
+          "display": "Unique ID: cd45839477d8f67c810f75f9595341b60464c584532dea1fb59f991bbf227623",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+27% to Damage over Time Multiplier",
+          "display": "+27% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# to maximum Energy Shield",
+          "display": "-1 to maximum Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# to maximum Mana",
+          "display": "-122 to maximum Mana",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Damage",
+          "display": "45% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: af2a9daed16fa6fdf92c03e0#0d2b0#8d8#8e8db0#0caecc4#5be1ae44cc",
+          "display": "Unique ID: af2a9daed16fa6fdf92c03e080d2b0728d86598e8db0870caecc415be1ae44cc",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Reflects opposite Ring",
+          "display": "Reflects opposite Ring",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "BodyArmour": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 1030",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 0.7098",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Has no Sockets",
+          "display": "Has no Sockets",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+1180 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #8bc4#7b1bde1#0b1#7c3#6be10b34fab5f02c5#4b4f78bf0f3",
+          "display": "Unique ID: 48bc407b1bde1120b14807242557c367056be10b34fab5f02c5404b4f78bf0f3",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9dcd17a56a4fb1#8fdf7eeca66b7ec76e7a6#2b59e1a86db8#5bb6d7#6c",
+          "display": "Unique ID: 9dcd17a56a4fb1898fdf7eeca66b7ec76e7a6672b59e1a86db825bb6d752936c",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #0e4#3ed79d5#5b4efaa4a40f25f3#8ecbbf7#5dbcb0#7d0e6#7e8f6#",
+          "display": "Unique ID: 1045090e433ed79d565b4efaa4a40f25f348ecbbf7385dbcb087d0e6467e8f62",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Ring2": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Reflects opposite Ring",
+          "display": "Reflects opposite Ring",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: bbb3#8ea4#0a0#2c0e8#1beec62b9b2#2a4b3#8ff6#0a3#2c8#",
+          "display": "Unique ID: bbb3478ea4530a072c0e8027281beec62b9b232a4b3078ff620a392c83666553",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: f2dcbb03bc8#7ea5bdb49e0#3dfac1a8#8b1c0b81cf0a7#6d1",
+          "display": "Unique ID: f2dcbb03bc82737ea5bdb49e0303dfac1a838b1c0b81cf0a73043014600016d1",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: bcf4b3#6f40f3a1d3aeedb7#5c66fb1fc14d3de30c0a3#0f26a28bc1#",
+          "display": "Unique ID: bcf4b306f40f3a1d3aeedb75516035c66fb1fc14d3de30c0a3810f26a28bc151",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 64",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1 Prefix Modifier allowed",
+          "display": "+1 Prefix Modifier allowed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "-# Suffix Modifiers allowed",
+          "display": "-2 Suffix Modifiers allowed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicit Modifiers Cannot Be Changed",
+          "display": "Implicit Modifiers Cannot Be Changed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Prefix Modifier magnitudes",
+          "display": "50% increased Prefix Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+31% to Damage over Time Multiplier",
+          "display": "+31% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Adds # to # Cold Damage to Attacks against you",
+          "display": "Adds 3 to 6 Cold Damage to Attacks against you",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to maximum Life",
+          "display": "+392 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% reduced Rarity of Items found",
+          "display": "49% reduced Rarity of Items found",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Damage",
+          "display": "52% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Boots": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 496",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 84",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+129 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "9% increased Life Regeneration rate",
+          "display": "9% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+5# to Intelligence",
+          "display": "+56 to Intelligence",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Life Regeneration rate",
+          "display": "20% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+32% to Chaos Resistance",
+          "display": "+32% to Chaos Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Movement Speed",
+          "display": "30% increased Movement Speed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Avoid being Chilled",
+          "display": "100% chance to Avoid being Chilled",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Avoid being Frozen",
+          "display": "100% chance to Avoid being Frozen",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "+2% to maximum Fire Resistance",
+          "display": "+2% to maximum Fire Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased Life Regeneration rate",
+          "display": "21% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: af0c8#5ef0#6a3#5e4#1de5ce6#3fe1#9a9e5e2#9f0",
+          "display": "Unique ID: af0c82155ef006a33765e470289271de5ce606483fe1996919a9e5e2922689f0",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1% to maximum Fire Resistance",
+          "display": "+1% to maximum Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 2b0#5c4d6#8d2#1efb7#6bb7d6#3d6#6b0#9bd0e",
+          "display": "Unique ID: 2b08350495c4d628d20341efb74866bb7d65285144433d616b0202783239bd0e",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: c8f8#7b0fe91da9e9c76dc2a8a4#1e49a4c3#6f95abaafed4#4bd0#",
+          "display": "Unique ID: c8f8347b0fe91da9e9c76dc2a8a441e49a4c356f95abaafed4074bd058592986",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to Armour",
+          "display": "+37 to Armour",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+48% to Fire Resistance",
+          "display": "+48% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Movement Speed",
+          "display": "35% increased Movement Speed",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Fire and Chaos Resistances",
+          "display": "+15% to Fire and Chaos Resistances",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Gloves": [
+        {
+          "mod": "Armour: #",
+          "display": "Armour: 751",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "ArmourBasePercentile: #",
+          "display": "ArmourBasePercentile: 0.9441",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 84",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Has # Abyssal Socket",
+          "display": "Has 1 Abyssal Socket",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Life",
+          "display": "+121 to maximum Life",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Ignites you inflict spread to other Enemies within # metres",
+          "display": "Ignites you inflict spread to other Enemies within 1.4 metres",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Area of Effect",
+          "display": "12% increased Area of Effect",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#1% increased Life Regeneration rate",
+          "display": "21% increased Life Regeneration rate",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: fb6#9a3fc5ae9#0cfbe17ad15b3e2ea2b2b6b1#3de32d8#3a5cd5e4#",
+          "display": "Unique ID: fb629a3fc5ae940cfbe17ad15b3e2ea2b2b6b16583de32d893a5cd5e47214842",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% of Physical Damage Converted to Fire Damage",
+          "display": "20% of Physical Damage Converted to Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Armour",
+          "display": "42% increased Armour",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Life Regeneration rate",
+          "display": "20% increased Life Regeneration rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+33% to Chaos Resistance",
+          "display": "+33% to Chaos Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% increased Stun and Block Recovery",
+          "display": "16% increased Stun and Block Recovery",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Area Damage",
+          "display": "15% increased Area Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: a8e7b8a41e6#1ac4#9a7#6c2#8d9#5e7acfb55c6c5#1b1c16c6b6b4",
+          "display": "Unique ID: a8e7b8a41e63601ac45249a75076c241178d955e7acfb55c6c551b1c16c6b6b4",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "3% increased Damage per # Strength",
+          "display": "3% increased Damage per 100 Strength",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+35% to Chaos Resistance",
+          "display": "+35% to Chaos Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% increased Area of Effect",
+          "display": "16% increased Area of Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#7% increased Area Damage",
+          "display": "17% increased Area Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Damage during any Flask Effect",
+          "display": "28% increased Damage during any Flask Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: #0febe1af2af3ef2#7ec6a0#1ef7#3fbdf6c0#2f9fb3a0#8b0b",
+          "display": "Unique ID: 254070febe1af2af3ef29267ec6a051ef744853fbdf6c06602f9fb3a01828b0b",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Inflict Fire Exposure on Hit, applying -#1% to Fire Resistance",
+          "display": "Inflict Fire Exposure on Hit, applying -11% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+18% to Fire Damage over Time Multiplier",
+          "display": "+18% to Fire Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Belt": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 8",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Magic Utility Flasks cannot be Used",
+          "display": "Magic Utility Flasks cannot be Used",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Leftmost # Magic Utility Flasks constantly apply their Flask Effects to you",
+          "display": "Leftmost 4 Magic Utility Flasks constantly apply their Flask Effects to you",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Magic Utility Flask Effects cannot be removed",
+          "display": "Magic Utility Flask Effects cannot be removed",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+4# to Strength",
+          "display": "+42 to Strength",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Fire Resistance",
+          "display": "+25% to Fire Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+22% to Cold Resistance",
+          "display": "+22% to Cold Resistance",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #7cd9#9e5#0b8e6#6c3#1bc5f1bf0d90f1#5f6#4f83c5b2#1c8",
+          "display": "Unique ID: 399457cd9329e5480b8e626c341bc5f1bf0d90f12145f63926054f83c5b201c8",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+6# to Dexterity",
+          "display": "+60 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9e6d9#6b0#1d0#0c1#3e4#4a9#5a6e3bff6#8af12c1",
+          "display": "Unique ID: 9e6d969106b061d000c1113e41904a9224495a6e3bff68228955008908af12c1",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+5# to Dexterity",
+          "display": "+57 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+23% to Fire Resistance",
+          "display": "+23% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Cold Resistance",
+          "display": "+25% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #1da7bb28e26cf3#5f9#7a9#2ce5#8f85e0e0a40e4e5#",
+          "display": "Unique ID: 4280698981da7bb28e26cf355f9847a9253622ce5044188f85e0e0a40e4e5738",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+2# to Strength",
+          "display": "+27 to Strength",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+3# to Dexterity",
+          "display": "+31 to Dexterity",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Amulet": [
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Allocates Blood Drinker",
+          "display": "Allocates Blood Drinker",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gain #4% of Missing Unreserved Life before being Hit by an Enemy",
+          "display": "Gain 24% of Missing Unreserved Life before being Hit by an Enemy",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: b4fc8ed81ce1#9c02b41b7#4a8#1ef0#1b7e8f9#4ba5#9d5#5c8",
+          "display": "Unique ID: b4fc8ed81ce10879c02b41b7394a846277061ef071b7e8f9334ba5169d5295c8",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Mana Regeneration Rate",
+          "display": "32% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+9# to maximum Life",
+          "display": "+90 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Fire Resistance",
+          "display": "+15% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+38% to Cold Resistance",
+          "display": "+38% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+15% to Lightning Resistance",
+          "display": "+15% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #7d5#8b4#9ceefd48d7#3ad1f1#0dc9d1f81b4c7c2f73f5#5cdbb3#",
+          "display": "Unique ID: 6287d538b4429ceefd48d7503ad1f14960dc9d1f81b4c7c2f73f54715cdbb382",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Mana Regeneration Rate",
+          "display": "28% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+8# to maximum Life",
+          "display": "+88 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+21% to Fire Resistance",
+          "display": "+21% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+37% to Cold Resistance",
+          "display": "+37% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+14% to Lightning Resistance",
+          "display": "+14% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: ce2aaf4#2ad01a9#8dd06d1#7d2d8#9c82af6#6e31e48aa6a21cea8#",
+          "display": "Unique ID: ce2aaf422ad01a90338dd06d101867d2d8349c82af6286e31e48aa6a21cea868",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Mana Regeneration Rate",
+          "display": "34% increased Mana Regeneration Rate",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+6# to maximum Life",
+          "display": "+64 to maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+9% to Fire Resistance",
+          "display": "+9% to Fire Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+27% to Cold Resistance",
+          "display": "+27% to Cold Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+35% to Lightning Resistance",
+          "display": "+35% to Lightning Resistance",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Gain #6% of Missing Unreserved Life before being Hit by an Enemy",
+          "display": "Gain 26% of Missing Unreserved Life before being Hit by an Enemy",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Weapon": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 5",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% increased Cast Speed",
+          "display": "19% increased Cast Speed",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Elemental Damage per 1% Fire, Cold, or Lightning Resistance above #5%",
+          "display": "10% increased Elemental Damage per 1% Fire, Cold, or Lightning Resistance above 75%",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Quality does not increase Physical Damage",
+          "display": "Quality does not increase Physical Damage",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Grants 1% increased Area of Effect per 4% Quality",
+          "display": "Grants 1% increased Area of Effect per 4% Quality",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#0% increased Fire Damage",
+          "display": "10% increased Fire Damage",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Unique ID: #5df5bb4#5d2#7a06ee90df4c68d54ad4d5#0f9#1bc5f4b0ec",
+          "display": "Unique ID: 55df5bb46602985d297a06ee90df4c68d54ad4d5360f90461232671bc5f4b0ec",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+25% to Cold Damage over Time Multiplier",
+          "display": "+25% to Cold Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies you Kill have a #1% chance to Explode, dealing a tenth of their maximum Life as Physical Damage",
+          "display": "Enemies you Kill have a 31% chance to Explode, dealing a tenth of their maximum Life as Physical Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Attacks with this Weapon Penetrate 6% Elemental Resistances",
+          "display": "Attacks with this Weapon Penetrate 6% Elemental Resistances",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Implicit Modifier magnitudes",
+          "display": "110% increased Implicit Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #4bc3ceb46e0#3c9#5fff52b6#2e8ef8ba0b8faf3c04d7#3d2#6b2e",
+          "display": "Unique ID: 334bc3ceb46e04864493c9435fff52b6682e8ef8ba0b8faf3c04d763d2526b2e",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#8% increased Damage",
+          "display": "48% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased Fire Damage",
+          "display": "65% increased Fire Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Chaos Damage",
+          "display": "52% increased Chaos Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% increased Implicit Modifier magnitudes",
+          "display": "119% increased Implicit Modifier magnitudes",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 9e54cf4#1bb4f84ca41bbb9b7fc7cd10c0#5fcac2#5c4aa7a21ede5b9",
+          "display": "Unique ID: 9e54cf46542101bb4f84ca41bbb9b7fc7cd10c06005fcac205c4aa7a21ede5b9",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Elemental Damage",
+          "display": "40% increased Elemental Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+26% to Damage over Time Multiplier",
+          "display": "+26% to Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased Spell Damage",
+          "display": "21% increased Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+38% to Fire Damage over Time Multiplier",
+          "display": "+38% to Fire Damage over Time Multiplier",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "+1# to maximum Mana",
+          "display": "+110 to maximum Mana",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% chance to Ignite",
+          "display": "20% chance to Ignite",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        }
+      ],
+      "Offhand": [
+        {
+          "mod": "Energy Shield: #",
+          "display": "Energy Shield: 253",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "EnergyShieldBasePercentile: #",
+          "display": "EnergyShieldBasePercentile: 0.9946",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 0",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Sacrifice #0% of your Life when you Use or Trigger a Spell Skill",
+          "display": "Sacrifice 10% of your Life when you Use or Trigger a Spell Skill",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased maximum Life",
+          "display": "10% increased maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "5% increased Spell Damage per # Player Maximum Life",
+          "display": "5% increased Spell Damage per 100 Player Maximum Life",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: cf1dcefa7a1a33f83f2#5a6d41b21b4#3e7#7d3#0d3#4af6d3ca9",
+          "display": "Unique ID: cf1dcefa7a1a33f83f25845a6d41b21b443e707d3504990d38344444af6d3ca9",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#7% Chance to Block Spell Damage",
+          "display": "17% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Energy Shield",
+          "display": "174% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#1% increased maximum Life",
+          "display": "11% increased maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "6% increased Spell Damage per # Player Maximum Life",
+          "display": "6% increased Spell Damage per 100 Player Maximum Life",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 3d7#8e8#0cbd76fff2#8f3dccbafcaff0d7bd4#4ec1e5aa2#9f",
+          "display": "Unique ID: 3d780295278e81940cbd76fff2848f3dccbafcaff0d7bd4914ec1e5aa228969f",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% Chance to Block Spell Damage",
+          "display": "12% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Energy Shield",
+          "display": "122% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #1aeae3d29dedd6dbc73c5#7f99b1fb58bfc97a3fd8#8daf9#0b30f1a0",
+          "display": "Unique ID: 691aeae3d29dedd6dbc73c51227f99b1fb58bfc97a3fd858daf939420b30f1a0",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#3% Chance to Block Spell Damage",
+          "display": "13% Chance to Block Spell Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Energy Shield",
+          "display": "160% increased Energy Shield",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask1": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 27",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 1",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Used when Charges reach full",
+          "display": "Used when Charges reach full",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "+1# to Maximum Charges",
+          "display": "+16 to Maximum Charges",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recharges # Charges when you Consume an Ignited corpse",
+          "display": "Recharges 5 Charges when you Consume an Ignited corpse",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect have Malediction",
+          "display": "Enemies Ignited by you during Effect have Malediction",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: 0ef3dfa4#5c8c0f9#3d92ffd4b0d5f80b09c5#8fa6#9e0#5c5#1d6f3#",
+          "display": "Unique ID: 0ef3dfa405c8c0f924173d92ffd4b0d5f80b09c588fa629e075085c501d6f304",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect take #0% increased Damage",
+          "display": "Enemies Ignited by you during Effect take 10% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recover 2% of Life when you Kill an Enemy during Effect",
+          "display": "Recover 2% of Life when you Kill an Enemy during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: b60e2#2ff4#5e8ae2#5b7ab73ea6#6d7#0d2c9f7#9fc3#3af1#9c01c0e6",
+          "display": "Unique ID: b60e272ff4675e8ae2565b7ab73ea6596d710d2c9f739fc353af16099c01c0e6",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies Ignited by you during Effect take 8% increased Damage",
+          "display": "Enemies Ignited by you during Effect take 8% increased Damage",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Recover 3% of Life when you Kill an Enemy during Effect",
+          "display": "Recover 3% of Life when you Kill an Enemy during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Unique ID: #9b8#8e9#1bec7a7fe4#2d7#6d30f3#2c5#6f4ed80a1f3#",
+          "display": "Unique ID: 42588949b848e935566771bec7a7fe442d726d30f3892c546f4ed80a1f376029",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% increased Charge Recovery",
+          "display": "22% increased Charge Recovery",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Enemies you Kill during Effect have a #9% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+          "display": "Enemies you Kill during Effect have a 29% chance to Explode, dealing a tenth of their maximum Life as Damage of a Random Element",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask5": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 48",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Regenerate 3% of Life per second during Effect",
+          "display": "Regenerate 3% of Life per second during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#6% reduced Duration",
+          "display": "36% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#9% reduced Duration",
+          "display": "29% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#3% reduced Duration",
+          "display": "33% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask4": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 57",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#4% reduced Duration",
+          "display": "34% reduced Duration",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% reduced Duration",
+          "display": "35% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% additional Elemental Resistances during Effect",
+          "display": "20% additional Elemental Resistances during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Armour during Effect",
+          "display": "60% increased Armour during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask3": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 68",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#3% reduced Duration",
+          "display": "33% reduced Duration",
+          "frequency": 0.667,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Movement Speed during Effect",
+          "display": "14% increased Movement Speed during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% chance to Avoid being Shocked during Effect",
+          "display": "55% chance to Avoid being Shocked during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% reduced Duration",
+          "display": "25% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ],
+      "Flask2": [
+        {
+          "mod": "LevelReq: #",
+          "display": "LevelReq: 67",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "Implicits: #",
+          "display": "Implicits: 2",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#5% increased effect",
+          "display": "25% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased effect",
+          "display": "70% increased effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "Gains no Charges during Effect",
+          "display": "Gains no Charges during Effect",
+          "frequency": 1.0,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": true
+        },
+        {
+          "mod": "#4% reduced Duration",
+          "display": "34% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#0% increased Armour during Effect",
+          "display": "60% increased Armour during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#2% reduced Duration",
+          "display": "32% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% chance to Freeze, Shock and Ignite during Effect",
+          "display": "34% chance to Freeze, Shock and Ignite during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#6% reduced Duration",
+          "display": "26% reduced Duration",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        },
+        {
+          "mod": "#4% increased Movement Speed during Effect",
+          "display": "14% increased Movement Speed during Effect",
+          "frequency": 0.333,
+          "avg_value": 0.0,
+          "max_value": 0.0,
+          "craftable": false
+        }
+      ]
+    },
+    "node_heatmap": {
+      "39841": 0.6666666666666666,
+      "10829": 0.6666666666666666,
+      "10861": 0.3333333333333333,
+      "16775": 0.6666666666666666,
+      "20987": 0.6666666666666666,
+      "23027": 1.0,
+      "64587": 0.6666666666666666,
+      "6289": 1.0,
+      "26725": 1.0,
+      "46578": 0.6666666666666666,
+      "34171": 1.0,
+      "63447": 0.6666666666666666,
+      "15868": 1.0,
+      "34400": 1.0,
+      "26196": 1.0,
+      "25011": 1.0,
+      "49080": 1.0,
+      "33287": 1.0,
+      "65760": 1.0,
+      "4139": 1.0,
+      "65698": 0.6666666666666666,
+      "24383": 1.0,
+      "50422": 1.0,
+      "48287": 1.0,
+      "20551": 1.0,
+      "6245": 0.6666666666666666,
+      "29353": 1.0,
+      "48679": 0.6666666666666666,
+      "5643": 1.0,
+      "55906": 0.3333333333333333,
+      "29712": 0.6666666666666666,
+      "18901": 1.0,
+      "11505": 0.6666666666666666,
+      "6712": 1.0,
+      "6230": 0.6666666666666666,
+      "53118": 1.0,
+      "46519": 1.0,
+      "26712": 1.0,
+      "10238": 1.0,
+      "36949": 1.0,
+      "41415": 1.0,
+      "16167": 0.6666666666666666,
+      "58449": 0.6666666666666666,
+      "35503": 0.6666666666666666,
+      "65568": 0.6666666666666666,
+      "65762": 0.6666666666666666,
+      "44169": 1.0,
+      "44202": 1.0,
+      "32241": 0.6666666666666666,
+      "15117": 0.6666666666666666,
+      "4367": 0.6666666666666666,
+      "48480": 1.0,
+      "7444": 0.6666666666666666,
+      "5197": 0.6666666666666666,
+      "5743": 1.0,
+      "49178": 1.0,
+      "52502": 0.6666666666666666,
+      "9408": 0.6666666666666666,
+      "34483": 0.6666666666666666,
+      "30302": 0.6666666666666666,
+      "47175": 1.0,
+      "32249": 1.0,
+      "13714": 1.0,
+      "55190": 1.0,
+      "28330": 0.6666666666666666,
+      "1731": 1.0,
+      "12125": 0.6666666666666666,
+      "7960": 0.6666666666666666,
+      "48822": 0.6666666666666666,
+      "21958": 0.6666666666666666,
+      "14930": 1.0,
+      "46910": 1.0,
+      "19144": 0.6666666666666666,
+      "62429": 1.0,
+      "36047": 1.0,
+      "61355": 1.0,
+      "61198": 1.0,
+      "5152": 1.0,
+      "63048": 1.0,
+      "26523": 0.6666666666666666,
+      "30380": 1.0,
+      "3644": 1.0,
+      "5233": 1.0,
+      "10532": 1.0,
+      "22627": 1.0,
+      "26740": 0.3333333333333333,
+      "44184": 0.6666666666666666,
+      "2491": 1.0,
+      "65570": 0.3333333333333333,
+      "31683": 0.6666666666666666,
+      "50570": 0.6666666666666666,
+      "33755": 0.3333333333333333,
+      "62021": 0.6666666666666666,
+      "21650": 1.0,
+      "35288": 1.0,
+      "36881": 0.6666666666666666,
+      "63976": 0.6666666666666666,
+      "15405": 1.0,
+      "33631": 1.0,
+      "2219": 0.6666666666666666,
+      "63282": 1.0,
+      "55676": 1.0,
+      "24704": 1.0,
+      "23756": 0.6666666666666666,
+      "61419": 0.6666666666666666,
+      "55485": 1.0,
+      "59928": 1.0,
+      "4713": 0.6666666666666666,
+      "30733": 0.6666666666666666,
+      "17219": 0.6666666666666666,
+      "50904": 1.0,
+      "50862": 1.0,
+      "14936": 0.6666666666666666,
+      "64210": 1.0,
+      "29049": 0.6666666666666666,
+      "65696": 1.0,
+      "10031": 0.6666666666666666,
+      "64406": 0.6666666666666666,
+      "36678": 0.6666666666666666,
+      "44606": 0.6666666666666666,
+      "12382": 1.0,
+      "42659": 1.0,
+      "63723": 1.0,
+      "62319": 1.0,
+      "26270": 1.0,
+      "33740": 1.0,
+      "65034": 1.0,
+      "28475": 1.0,
+      "11730": 1.0,
+      "238": 0.6666666666666666,
+      "58218": 1.0,
+      "60472": 1.0,
+      "11497": 0.6666666666666666,
+      "9971": 1.0,
+      "7388": 0.3333333333333333,
+      "36634": 0.3333333333333333,
+      "47251": 0.3333333333333333,
+      "50197": 0.3333333333333333,
+      "64128": 0.3333333333333333,
+      "34513": 0.3333333333333333,
+      "33718": 0.3333333333333333,
+      "48423": 0.3333333333333333,
+      "5916": 0.3333333333333333,
+      "10490": 0.3333333333333333,
+      "8133": 0.3333333333333333,
+      "33479": 0.3333333333333333,
+      "6204": 0.3333333333333333,
+      "9995": 0.3333333333333333,
+      "65770": 0.6666666666666666,
+      "55649": 0.3333333333333333,
+      "48267": 0.3333333333333333,
+      "11088": 0.3333333333333333,
+      "1325": 0.3333333333333333,
+      "65744": 0.3333333333333333,
+      "62588": 0.3333333333333333,
+      "7374": 0.3333333333333333,
+      "15073": 0.3333333333333333,
+      "44967": 0.3333333333333333,
+      "25168": 0.3333333333333333,
+      "5430": 0.3333333333333333,
+      "61262": 0.3333333333333333,
+      "57279": 0.3333333333333333,
+      "29933": 0.3333333333333333,
+      "14057": 0.3333333333333333,
+      "40653": 0.3333333333333333,
+      "11859": 0.3333333333333333,
+      "65746": 0.3333333333333333,
+      "25989": 0.3333333333333333,
+      "65754": 0.3333333333333333,
+      "4833": 0.3333333333333333,
+      "23984": 0.3333333333333333,
+      "48505": 0.3333333333333333,
+      "62017": 0.3333333333333333,
+      "44429": 0.3333333333333333,
+      "27166": 0.3333333333333333,
+      "31471": 0.3333333333333333,
+      "32245": 0.3333333333333333,
+      "24083": 0.3333333333333333,
+      "3533": 0.3333333333333333,
+      "37326": 0.3333333333333333,
+      "54127": 0.3333333333333333,
+      "18103": 0.3333333333333333,
+      "48929": 0.3333333333333333,
+      "65706": 0.3333333333333333,
+      "10221": 0.3333333333333333,
+      "9386": 0.3333333333333333,
+      "542": 0.3333333333333333,
+      "53793": 0.3333333333333333,
+      "24914": 0.3333333333333333,
+      "65108": 0.3333333333333333,
+      "44941": 0.3333333333333333,
+      "16544": 0.3333333333333333,
+      "6446": 0.3333333333333333,
+      "49412": 0.3333333333333333,
+      "48109": 0.3333333333333333,
+      "31080": 0.3333333333333333,
+      "43374": 0.3333333333333333
+    }
+  },
+  "leaderboard": [
+    {
+      "character": "julybyday",
+      "account": "Chicken-3209",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 6,
+      "score": {
+        "total": 0.8315,
+        "survivability": 1.0,
+        "dps": 0.9867,
+        "speed": 0.5,
+        "economy": 0.4389,
+        "consistency": 0.6969
+      },
+      "main_skill": "",
+      "life": 19106,
+      "energy_shield": 3669,
+      "effective_hp": 85205,
+      "dps": 17881629,
+      "cost_chaos": 45240
+    },
+    {
+      "character": "GeayuMirage",
+      "account": "Geayukari31-5450",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 4,
+      "score": {
+        "total": 0.5713,
+        "survivability": 0.2528,
+        "dps": 1.0,
+        "speed": 0.5,
+        "economy": 0.4391,
+        "consistency": 0.6692
+      },
+      "main_skill": "",
+      "life": 18557,
+      "energy_shield": 3196,
+      "effective_hp": 29694,
+      "dps": 18120818,
+      "cost_chaos": 45226
+    },
+    {
+      "character": "Valakos_Eier",
+      "account": "ps85-4960",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 11,
+      "score": {
+        "total": 0.5514,
+        "survivability": 0.6768,
+        "dps": 0.4724,
+        "speed": 0.5,
+        "economy": 0.4423,
+        "consistency": 0.5646
+      },
+      "main_skill": "",
+      "life": 22052,
+      "energy_shield": 284,
+      "effective_hp": 61196,
+      "dps": 8625432,
+      "cost_chaos": 44972
+    },
+    {
+      "character": "OsakoTamusho",
+      "account": "yHeavyMetal-1381",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 13,
+      "score": {
+        "total": 0.4127,
+        "survivability": 0.4689,
+        "dps": 0.3277,
+        "speed": 0.5,
+        "economy": 0.2388,
+        "consistency": 0.6446
+      },
+      "main_skill": "",
+      "life": 16014,
+      "energy_shield": 2859,
+      "effective_hp": 45751,
+      "dps": 6019812,
+      "cost_chaos": 61110
+    },
+    {
+      "character": "DisabledXhongi",
+      "account": "kasar_dobi-3915",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 15,
+      "score": {
+        "total": 0.2932,
+        "survivability": 0.2533,
+        "dps": 0.2477,
+        "speed": 0.5,
+        "economy": 0.2228,
+        "consistency": 0.4681
+      },
+      "main_skill": "",
+      "life": 7025,
+      "energy_shield": 169,
+      "effective_hp": 29732,
+      "dps": 4579894,
+      "cost_chaos": 62374
+    },
+    {
+      "character": "Yenma_Mirage",
+      "account": "ArthurPendragon57-7682",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 10,
+      "score": {
+        "total": 0.2921,
+        "survivability": 0.0864,
+        "dps": 0.0649,
+        "speed": 0.5,
+        "economy": 0.9953,
+        "consistency": 0.4312
+      },
+      "main_skill": "",
+      "life": 7666,
+      "energy_shield": 262,
+      "effective_hp": 17336,
+      "dps": 1290808,
+      "cost_chaos": 1119
+    },
+    {
+      "character": "Winter_Mirage_RF",
+      "account": "coke_sis-0823",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 9,
+      "score": {
+        "total": 0.2843,
+        "survivability": 0.2714,
+        "dps": 0.1667,
+        "speed": 0.5,
+        "economy": 0.2023,
+        "consistency": 0.5892
+      },
+      "main_skill": "",
+      "life": 10002,
+      "energy_shield": 1670,
+      "effective_hp": 31076,
+      "dps": 3122810,
+      "cost_chaos": 64005
+    },
+    {
+      "character": "BoTzMirage",
+      "account": "BoTz_-5169",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 5,
+      "score": {
+        "total": 0.2793,
+        "survivability": 0.1921,
+        "dps": 0.1412,
+        "speed": 0.5,
+        "economy": 0.4527,
+        "consistency": 0.5185
+      },
+      "main_skill": "",
+      "life": 10506,
+      "energy_shield": 633,
+      "effective_hp": 25189,
+      "dps": 2662787,
+      "cost_chaos": 44147
+    },
+    {
+      "character": "Brain\u318d",
+      "account": "Brainwar-1546",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 1,
+      "score": {
+        "total": 0.2729,
+        "survivability": 0.0731,
+        "dps": 0.0588,
+        "speed": 0.5,
+        "economy": 1.0,
+        "consistency": 0.2971
+      },
+      "main_skill": "",
+      "life": 5433,
+      "energy_shield": 109,
+      "effective_hp": 16346,
+      "dps": 1179878,
+      "cost_chaos": 749
+    },
+    {
+      "character": "YARFM",
+      "account": "Miser-3719",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 12,
+      "score": {
+        "total": 0.2497,
+        "survivability": 0.0517,
+        "dps": 0.0011,
+        "speed": 0.5,
+        "economy": 0.9999,
+        "consistency": 0.3125
+      },
+      "main_skill": "",
+      "life": 7135,
+      "energy_shield": 321,
+      "effective_hp": 14757,
+      "dps": 142853,
+      "cost_chaos": 757
+    },
+    {
+      "character": "Kimchi_NeilArmstrong",
+      "account": "\ubb35\uc740\uc9c0\uae40\uce58\ucc1c2-7878",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 2,
+      "score": {
+        "total": 0.1958,
+        "survivability": 0.0561,
+        "dps": 0.0729,
+        "speed": 0.5,
+        "economy": 0.4131,
+        "consistency": 0.4233
+      },
+      "main_skill": "",
+      "life": 8230,
+      "energy_shield": 136,
+      "effective_hp": 15083,
+      "dps": 1435143,
+      "cost_chaos": 47286
+    },
+    {
+      "character": "Meowshiro",
+      "account": "ShairoNN-4081",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 3,
+      "score": {
+        "total": 0.1536,
+        "survivability": 0.0018,
+        "dps": 0.0011,
+        "speed": 0.5,
+        "economy": 0.4088,
+        "consistency": 0.4127
+      },
+      "main_skill": "",
+      "life": 5380,
+      "energy_shield": 124,
+      "effective_hp": 11052,
+      "dps": 141748,
+      "cost_chaos": 47625
+    },
+    {
+      "character": "RFyippeeeeeeeeeeeeeeeee",
+      "account": "Hope-4551",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 7,
+      "score": {
+        "total": 0.1466,
+        "survivability": 0.092,
+        "dps": 0.0,
+        "speed": 0.5,
+        "economy": 0.2311,
+        "consistency": 0.2971
+      },
+      "main_skill": "",
+      "life": 6150,
+      "energy_shield": 85,
+      "effective_hp": 17751,
+      "dps": 122270,
+      "cost_chaos": 61720
+    },
+    {
+      "character": "\uad00\uce21\uae30",
+      "account": "ehdgjsid-4812",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 14,
+      "score": {
+        "total": 0.1406,
+        "survivability": 0.0488,
+        "dps": 0.0537,
+        "speed": 0.5,
+        "economy": 0.0,
+        "consistency": 0.5738
+      },
+      "main_skill": "",
+      "life": 5557,
+      "energy_shield": 196,
+      "effective_hp": 14542,
+      "dps": 1088879,
+      "cost_chaos": 80044
+    },
+    {
+      "character": "Fourtywindowshopper",
+      "account": "Fourty3-6301",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 8,
+      "score": {
+        "total": 0.1374,
+        "survivability": 0.0,
+        "dps": 0.0074,
+        "speed": 0.5,
+        "economy": 0.2137,
+        "consistency": 0.5308
+      },
+      "main_skill": "",
+      "life": 8244,
+      "energy_shield": 0,
+      "effective_hp": 10915,
+      "dps": 256066,
+      "cost_chaos": 63099
+    }
+  ]
+}

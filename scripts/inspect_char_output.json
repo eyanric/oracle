@@ -1,0 +1,1311 @@
+{
+  "responses": [
+    {
+      "status": 200,
+      "url": "https://poe.ninja/poe1/builds/mirage/character/Brainwar-1546/Brain%E3%86%8D?i=0&search=class%3DChieftain%26skills%3DRighteous%2BFire",
+      "ct": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap",
+      "ct": "text/css; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap",
+      "ct": "text/css; charset=utf-8"
+    },
+    {
+      "status": 204,
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-KP9BFRZBHE&gtm=45je64a1h2v888205588za200zd888205588&_p=1776114646005&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAE&ae=a&are=1&cid=1235960501.1776114646&frm=0&pscdl=noapi&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938466~115938469~117266400~118442252&sid=1776114646&sct=1&seg=0&dl=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%E3%86%8D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&dt=Builds%20-%20Brain%E3%86%8D%20-%20Path%20of%20Exile%201%20-%20poe.ninja&en=view_search_results&_fv=1&_nsi=1&_ss=1&ep.content_group=poe1%2FBuild%20Character&ep.search_term=class%3DChieftain%26skills%3DRighteous%2BFire&tfd=215",
+      "ct": "text/plain"
+    },
+    {
+      "status": 200,
+      "url": "https://assets.poe.ninja/_astro/buildLinks.DllL2SZt.js",
+      "ct": "text/javascript"
+    },
+    {
+      "status": 200,
+      "url": "https://assets.poe.ninja/_astro/BuildsNavBar.Cx5PoWNJ.js",
+      "ct": "text/javascript"
+    },
+    {
+      "status": 200,
+      "url": "https://btloader.com/tag?o=5150306120761344&upapi=true",
+      "ct": "application/javascript"
+    },
+    {
+      "status": 200,
+      "url": "https://prod.uidapi.com/static/js/uid2-sdk-2.0.0.js",
+      "ct": "text/javascript;charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "url": "https://fid.agkn.com/f?apiKey=2104320612&r=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&r=http%3A%2F%2Flocalhost%3A10000%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D",
+      "ct": "application/javascript;charset=iso-8859-1"
+    },
+    {
+      "status": 204,
+      "url": "https://api.rlcdn.com/api/identity/envelope?pid=13250",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://poe.ninja/poe1/api/data/index-state",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+      "ct": "text/javascript; charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "url": "https://poe.ninja/poe1/api/builds/1910-20260413-09480/character?account=Brainwar-1546&name=Brain%E3%86%8D&overview=mirage&type=0&timeMachine=",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://btloader.com/trustedIframe.html?o=5150306120761344&upapi=true",
+      "ct": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&ref=&_it=amazon&partner_id=403",
+      "ct": "text/plain"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.id5-sync.com/api/1.0/id5-api.js",
+      "ct": "text/javascript;charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://pogo.ccgateway.net/v1/p/5bb3e20859/classification?url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire",
+      "ct": "text/html; charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "url": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N1cHBvcnRSYXBpZERlY2F5R2VtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/bed2b2a224/SupportRapidDecayGem.png",
+      "ct": "image/png"
+    },
+    {
+      "status": 200,
+      "url": "https://id5-sync.com/api/config/prebid",
+      "ct": "application/json;charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/1/userId",
+      "ct": "text/javascript; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12556&site_id=110932&zone_id=523774&size_id=2&alt_size_ids=55&rp_schain=1.0,1!playwire.com,1025368,1,,,&eid_crwdcntrl.net=3a382bc7114d1c745a6e400fb544185ca02c956e0321f6c37f35ae364d7ae6cf%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=dc51611a-5a0a-4181-ad43-99699d1f701d%5E1%5E%5E%5E%5E%5E&eid_neustar.biz=E1%3AZ2PgkFZ5zC2auEEd9PvQSdRsyAXKLUx0TLzdAuAqlo1kQjlSjlBfemDqpa_GkVng-dVV1tkOy0W74n6qk-t9ZuVJAKlUtcwt71CpxBwo9yQ%5E1%5E%5E%5E%5E%5EfabrickId&eid_33across.com=v1.0014000001YrMoYAAV.1052.lSyO3PqhvxX0l9wUICppfbF7jAge%2BxPpKCOm3umDzmCOGMegVZXkCbhmFMwX%2Bdx3DQGo92wG897l4Rh8AjHQiHQzzx8SS2qBQbqg6UbEt%2Fyu4kJ9ZYRXjUV51%2BUb6XfLpZHgTO%2FY4BzWbRBvc9TZo3Sfy5Z6SSSWuMh%2BiQD4M9tL5XJxNdgTOilyKB9d6RN4A95CNY995YckVjgQ448K%2Fm3euiKUXQCfe0V374YAB5U1EjvnlUDw6EZbGmioc2z6rMuthW9IyyHZbD4rBOAK6BzLXqiBJb9%2BqqmpFYBk%2BMp%2F8WqqYlP8wzNIlyzdDHWysTcLQsbvG5OwOg4gY0Q0SuAG31aCfm8G1n6gJhPVTu%2Bf7VYDoQkcRlhAGjMG1PjHKHnh1r5lVzcjap9soWY%2F1xMkJ7efud5kRMp5Yh%2Fl4mjvbzPZW%2Fq%2FT7XP2lSqJwIZba%2F8VBb5JzwLD3v3Mcpc2Ho9KdFUER5noYLn40fbfyDSEMhFLbABWjPrvDsytuhbz6vqUiwaElrXsYwI5syQegt%2FSdTbybawd058zIozggqdPXZ1Ia1wzzOOQmil0bdOrdmcEPZDYDx5Pj7SLFFO8Xzg6zxaFh1uKFH%2FBO7qtFqhQT2QxSXzH1PCFQKW8LE%2Fd9qbq2F80P3xl7LGfNlyxgihxSd6fK7BrX%2FZSWEUcjRHvHuwgYhArN2ihPNbRCofu1kYtQYk9sYtABYu4vDA2IZqHn%2B1rOY%2BlYfxzdfdfHMl8HkDBDEPN0nKVkvCZuHJ4oMM876PYPwPVjF%2FRF7nPYSAynoHPnOb26CvIxmIHzNTSG4l5HJYsCIcsSUWCOaMGKGM1omOYidpOCtqJSX%2F%2FodAvMm5TETS7w%2FtTeB9dW7Q7yojbo5mPIjp1K0pRivtIHxYdkcy%2Bme3JdtFoGNSkLcsEBDsndSlQujd0gg4iHphb8ZesNUPRxqm8jvT%2BJ8NN1I5A10W6lUUxqvYWmOq1XFxNdSP%2FOcfKDFb2qO%2B6N6mEd5TsPlu%2BaXC3%2FZLlzh5Td8LvKknzScEbgLXia0IYQt%2Br4cIc%2B%2F4f%2FZhFSV9dLbMsV01493KybTydp24uBrdCD%2BZSURmSW4qBWgCOGOyDVMACAjjpqR4W9%2B53Tbh5fIHjJZrEyxj8Vjd6NXQTO3KGHQQ3yn6p51vlviw9o5DP%2FlFDdx4hQCLhwtn4dD34zjn1e%2B5Tlu8MlZEd4ndKCMkmKrfe0ZahdMO94x1iZ9IDcE%2Fg7%2FK7TaZB8ffdinFimEiu7MRefzzpuCL7y0WieV7Hm7ugyoYjxVVKyGy5tDg1Vy88Pd6i1pAZ5CvTKcevcKwrS0O%2Fu5Sgr7JOKQj7I%2B8y9UgnWd114pgzd%2BGfCetcWTagmFNWkeUB1JYqNg6HcdCVpVTTFzD%2BAJaiNn02XKk%5E1%5E%5E%5E%5E%5E&eid_criteo.com=jxjdAl9JaUhVaSUyQmNEVnNWZmhuaG5Ca25ZaDhFJTJGbmpVYTR3NUFiSWVPJTJCa2ZJcHFDem5oRVlvZ215S2VkQnJBb0EzRVN0OG9HOWh0SkMwRXlMJTJCQkU2R3RDaFpnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_linkedin.com=50d1154c-03dd-42ba-b129-f474c11839d4%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.domain=poe.ninja&tg_i.page=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.documentLang=en&tg_i.cat=681%2CIAB9-30%2C680&tg_i.sectioncat=681%2CIAB9-30%2C680&tg_i.pagecat=681%2CIAB9-30%2C680&tg_i.mobile=0&tg_i.pos=btf&tg_i.sitecont_cat=games_hardcore%2Cvideo_gaming&tg_i.adunit=leaderboard_btf&tg_i.dfp_ad_unit_code=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-desktop_leaderboard%2F1025368-w%3A75182-desktop_leaderboard-ROS&tk_flint=pbjs_lite_v10.23.0&x_source.tid=ubbb9c1f7-1c56-4f2d-9254-2399e16a78cd&l_pb_bid_id=5d8a6a66-c999-4a95-b9ea-fbfe91e0b673&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u45a9c266-f4ec-4685-9b56-5f9a376300d1&rp_hard_floor=0.26&p_site.mobile=0&p_gpid=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-desktop_leaderboard%2F1025368-w%3A75182-desktop_leaderboard-ROS%23leaderboard_btf&m_ch_ua=%22Not%3AA-Brand%22%7Cv%3D%2299%22%2C%22HeadlessChrome%22%7Cv%3D%22145%22%2C%22Chromium%22%7Cv%3D%22145%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=1&rand=0.6300128271273172",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/script/launcher/2/user.js",
+      "ct": "text/javascript; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/script/launcher/1/customevents.js",
+      "ct": "text/javascript; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/script/launcher/6/api.js",
+      "ct": "text/javascript; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12556&site_id=110932&zone_id=523774&size_id=2&alt_size_ids=55&p_pos=atf&rp_schain=1.0,1!playwire.com,1025368,1,,,&eid_crwdcntrl.net=3a382bc7114d1c745a6e400fb544185ca02c956e0321f6c37f35ae364d7ae6cf%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=dc51611a-5a0a-4181-ad43-99699d1f701d%5E1%5E%5E%5E%5E%5E&eid_neustar.biz=E1%3AZ2PgkFZ5zC2auEEd9PvQSdRsyAXKLUx0TLzdAuAqlo1kQjlSjlBfemDqpa_GkVng-dVV1tkOy0W74n6qk-t9ZuVJAKlUtcwt71CpxBwo9yQ%5E1%5E%5E%5E%5E%5EfabrickId&eid_33across.com=v1.0014000001YrMoYAAV.1052.lSyO3PqhvxX0l9wUICppfbF7jAge%2BxPpKCOm3umDzmCOGMegVZXkCbhmFMwX%2Bdx3DQGo92wG897l4Rh8AjHQiHQzzx8SS2qBQbqg6UbEt%2Fyu4kJ9ZYRXjUV51%2BUb6XfLpZHgTO%2FY4BzWbRBvc9TZo3Sfy5Z6SSSWuMh%2BiQD4M9tL5XJxNdgTOilyKB9d6RN4A95CNY995YckVjgQ448K%2Fm3euiKUXQCfe0V374YAB5U1EjvnlUDw6EZbGmioc2z6rMuthW9IyyHZbD4rBOAK6BzLXqiBJb9%2BqqmpFYBk%2BMp%2F8WqqYlP8wzNIlyzdDHWysTcLQsbvG5OwOg4gY0Q0SuAG31aCfm8G1n6gJhPVTu%2Bf7VYDoQkcRlhAGjMG1PjHKHnh1r5lVzcjap9soWY%2F1xMkJ7efud5kRMp5Yh%2Fl4mjvbzPZW%2Fq%2FT7XP2lSqJwIZba%2F8VBb5JzwLD3v3Mcpc2Ho9KdFUER5noYLn40fbfyDSEMhFLbABWjPrvDsytuhbz6vqUiwaElrXsYwI5syQegt%2FSdTbybawd058zIozggqdPXZ1Ia1wzzOOQmil0bdOrdmcEPZDYDx5Pj7SLFFO8Xzg6zxaFh1uKFH%2FBO7qtFqhQT2QxSXzH1PCFQKW8LE%2Fd9qbq2F80P3xl7LGfNlyxgihxSd6fK7BrX%2FZSWEUcjRHvHuwgYhArN2ihPNbRCofu1kYtQYk9sYtABYu4vDA2IZqHn%2B1rOY%2BlYfxzdfdfHMl8HkDBDEPN0nKVkvCZuHJ4oMM876PYPwPVjF%2FRF7nPYSAynoHPnOb26CvIxmIHzNTSG4l5HJYsCIcsSUWCOaMGKGM1omOYidpOCtqJSX%2F%2FodAvMm5TETS7w%2FtTeB9dW7Q7yojbo5mPIjp1K0pRivtIHxYdkcy%2Bme3JdtFoGNSkLcsEBDsndSlQujd0gg4iHphb8ZesNUPRxqm8jvT%2BJ8NN1I5A10W6lUUxqvYWmOq1XFxNdSP%2FOcfKDFb2qO%2B6N6mEd5TsPlu%2BaXC3%2FZLlzh5Td8LvKknzScEbgLXia0IYQt%2Br4cIc%2B%2F4f%2FZhFSV9dLbMsV01493KybTydp24uBrdCD%2BZSURmSW4qBWgCOGOyDVMACAjjpqR4W9%2B53Tbh5fIHjJZrEyxj8Vjd6NXQTO3KGHQQ3yn6p51vlviw9o5DP%2FlFDdx4hQCLhwtn4dD34zjn1e%2B5Tlu8MlZEd4ndKCMkmKrfe0ZahdMO94x1iZ9IDcE%2Fg7%2FK7TaZB8ffdinFimEiu7MRefzzpuCL7y0WieV7Hm7ugyoYjxVVKyGy5tDg1Vy88Pd6i1pAZ5CvTKcevcKwrS0O%2Fu5Sgr7JOKQj7I%2B8y9UgnWd114pgzd%2BGfCetcWTagmFNWkeUB1JYqNg6HcdCVpVTTFzD%2BAJaiNn02XKk%5E1%5E%5E%5E%5E%5E&eid_criteo.com=jxjdAl9JaUhVaSUyQmNEVnNWZmhuaG5Ca25ZaDhFJTJGbmpVYTR3NUFiSWVPJTJCa2ZJcHFDem5oRVlvZ215S2VkQnJBb0EzRVN0OG9HOWh0SkMwRXlMJTJCQkU2R3RDaFpnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_linkedin.com=50d1154c-03dd-42ba-b129-f474c11839d4%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.domain=poe.ninja&tg_i.page=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.documentLang=en&tg_i.cat=681%2CIAB9-30%2C680&tg_i.sectioncat=681%2CIAB9-30%2C680&tg_i.pagecat=681%2CIAB9-30%2C680&tg_i.mobile=0&tg_i.pos=atf&tg_i.sitecont_cat=games_hardcore%2Cvideo_gaming&tg_i.adunit=leaderboard_atf&tg_i.dfp_ad_unit_code=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-desktop_leaderboard%2F1025368-w%3A75182-desktop_leaderboard-ROS&tk_flint=pbjs_lite_v10.23.0&x_source.tid=ubbb9c1f7-1c56-4f2d-9254-2399e16a78cd&l_pb_bid_id=aa4f147a-2f30-4d25-8dea-091386ad78d0&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=u4da47308-8832-45fa-b772-f0ad2eead03a&rp_hard_floor=0.26&p_site.mobile=0&p_gpid=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-desktop_leaderboard%2F1025368-w%3A75182-desktop_leaderboard-ROS%23leaderboard_atf&m_ch_ua=%22Not%3AA-Brand%22%7Cv%3D%2299%22%2C%22HeadlessChrome%22%7Cv%3D%22145%22%2C%22Chromium%22%7Cv%3D%22145%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=1&rand=0.6419652792170012",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=12556&site_id=110932&zone_id=523774&size_id=2&alt_size_ids=43%2C55%2C117&rp_schain=1.0,1!playwire.com,1025368,1,,,&eid_crwdcntrl.net=3a382bc7114d1c745a6e400fb544185ca02c956e0321f6c37f35ae364d7ae6cf%5E1%5E%5E%5E%5E%5E&eid_pubcid.org=dc51611a-5a0a-4181-ad43-99699d1f701d%5E1%5E%5E%5E%5E%5E&eid_neustar.biz=E1%3AZ2PgkFZ5zC2auEEd9PvQSdRsyAXKLUx0TLzdAuAqlo1kQjlSjlBfemDqpa_GkVng-dVV1tkOy0W74n6qk-t9ZuVJAKlUtcwt71CpxBwo9yQ%5E1%5E%5E%5E%5E%5EfabrickId&eid_33across.com=v1.0014000001YrMoYAAV.1052.lSyO3PqhvxX0l9wUICppfbF7jAge%2BxPpKCOm3umDzmCOGMegVZXkCbhmFMwX%2Bdx3DQGo92wG897l4Rh8AjHQiHQzzx8SS2qBQbqg6UbEt%2Fyu4kJ9ZYRXjUV51%2BUb6XfLpZHgTO%2FY4BzWbRBvc9TZo3Sfy5Z6SSSWuMh%2BiQD4M9tL5XJxNdgTOilyKB9d6RN4A95CNY995YckVjgQ448K%2Fm3euiKUXQCfe0V374YAB5U1EjvnlUDw6EZbGmioc2z6rMuthW9IyyHZbD4rBOAK6BzLXqiBJb9%2BqqmpFYBk%2BMp%2F8WqqYlP8wzNIlyzdDHWysTcLQsbvG5OwOg4gY0Q0SuAG31aCfm8G1n6gJhPVTu%2Bf7VYDoQkcRlhAGjMG1PjHKHnh1r5lVzcjap9soWY%2F1xMkJ7efud5kRMp5Yh%2Fl4mjvbzPZW%2Fq%2FT7XP2lSqJwIZba%2F8VBb5JzwLD3v3Mcpc2Ho9KdFUER5noYLn40fbfyDSEMhFLbABWjPrvDsytuhbz6vqUiwaElrXsYwI5syQegt%2FSdTbybawd058zIozggqdPXZ1Ia1wzzOOQmil0bdOrdmcEPZDYDx5Pj7SLFFO8Xzg6zxaFh1uKFH%2FBO7qtFqhQT2QxSXzH1PCFQKW8LE%2Fd9qbq2F80P3xl7LGfNlyxgihxSd6fK7BrX%2FZSWEUcjRHvHuwgYhArN2ihPNbRCofu1kYtQYk9sYtABYu4vDA2IZqHn%2B1rOY%2BlYfxzdfdfHMl8HkDBDEPN0nKVkvCZuHJ4oMM876PYPwPVjF%2FRF7nPYSAynoHPnOb26CvIxmIHzNTSG4l5HJYsCIcsSUWCOaMGKGM1omOYidpOCtqJSX%2F%2FodAvMm5TETS7w%2FtTeB9dW7Q7yojbo5mPIjp1K0pRivtIHxYdkcy%2Bme3JdtFoGNSkLcsEBDsndSlQujd0gg4iHphb8ZesNUPRxqm8jvT%2BJ8NN1I5A10W6lUUxqvYWmOq1XFxNdSP%2FOcfKDFb2qO%2B6N6mEd5TsPlu%2BaXC3%2FZLlzh5Td8LvKknzScEbgLXia0IYQt%2Br4cIc%2B%2F4f%2FZhFSV9dLbMsV01493KybTydp24uBrdCD%2BZSURmSW4qBWgCOGOyDVMACAjjpqR4W9%2B53Tbh5fIHjJZrEyxj8Vjd6NXQTO3KGHQQ3yn6p51vlviw9o5DP%2FlFDdx4hQCLhwtn4dD34zjn1e%2B5Tlu8MlZEd4ndKCMkmKrfe0ZahdMO94x1iZ9IDcE%2Fg7%2FK7TaZB8ffdinFimEiu7MRefzzpuCL7y0WieV7Hm7ugyoYjxVVKyGy5tDg1Vy88Pd6i1pAZ5CvTKcevcKwrS0O%2Fu5Sgr7JOKQj7I%2B8y9UgnWd114pgzd%2BGfCetcWTagmFNWkeUB1JYqNg6HcdCVpVTTFzD%2BAJaiNn02XKk%5E1%5E%5E%5E%5E%5E&eid_criteo.com=jxjdAl9JaUhVaSUyQmNEVnNWZmhuaG5Ca25ZaDhFJTJGbmpVYTR3NUFiSWVPJTJCa2ZJcHFDem5oRVlvZ215S2VkQnJBb0EzRVN0OG9HOWh0SkMwRXlMJTJCQkU2R3RDaFpnJTNEJTNE%5E1%5E%5E%5E%5E%5E&eid_linkedin.com=50d1154c-03dd-42ba-b129-f474c11839d4%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.domain=poe.ninja&tg_i.page=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tg_i.documentLang=en&tg_i.cat=681%2CIAB9-30%2C680&tg_i.sectioncat=681%2CIAB9-30%2C680&tg_i.pagecat=681%2CIAB9-30%2C680&tg_i.mobile=0&tg_i.pos=oop&tg_i.sitecont_cat=games_hardcore%2Cvideo_gaming&tg_i.adunit=pw-oop-bottom_rail&tg_i.dfp_ad_unit_code=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-bottom_rail%2F1025368-w%3A75182-bottom_rail-ROS&tk_flint=pbjs_lite_v10.23.0&x_source.tid=ubbb9c1f7-1c56-4f2d-9254-2399e16a78cd&l_pb_bid_id=9f64d8c3-a257-4915-87ab-0c2693c769b2&p_screen_res=1280x720&rp_secure=1&x_imp.ext.tid=uf31321c3-b017-4bd5-9c18-581f633b9ad5&rp_hard_floor=0.31&p_site.mobile=0&p_gpid=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-bottom_rail%2F1025368-w%3A75182-bottom_rail-ROS&m_ch_ua=%22Not%3AA-Brand%22%7Cv%3D%2299%22%2C%22HeadlessChrome%22%7Cv%3D%22145%22%2C%22Chromium%22%7Cv%3D%22145%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=1&rand=0.6543970884099631",
+      "ct": "application/json"
+    },
+    {
+      "status": 204,
+      "url": "https://api.btloader.com/exd?tid=p40ZPZ526-oQD7iVQB-9d88aebdf9&sid=0SKMdiPoX-XSsOO0YCN9-9d88aebdf9&cv=2.1.186-5-gb7ec539&upapi=true",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=10.23.0&referrer=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tmax=1000&fledge=true",
+      "ct": "application/json; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://api.id5-sync.com/analytics/483/id5-api-js",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/setUser?parent=5bb3e20859&site=poe.ninja&ccuid=009c087b-7606-48fb-bb56-733050c548ce&ccsid=ec225b74-6659-4924-b23c-197cb733a58c",
+      "ct": "text/javascript"
+    },
+    {
+      "status": 200,
+      "url": "https://script-api.ccgateway.net/script/bundle?id=poe.ninja&parentId=5bb3e20859",
+      "ct": "text/javascript; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=10.23.0&referrer=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&tmax=3000&fledge=true",
+      "ct": "application/json; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://rp.liadm.com/j?dtstmp=1776114647262&did=did-0046&se=e30&duid=f5d4f94406dd--01kp4axfag8hjn5vgssy6mtcyv&tv=10.23.0&pu=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&wpn=prebid&cd=.poe.ninja",
+      "ct": "application/json"
+    },
+    {
+      "status": 200,
+      "url": "https://a.ad.gt/api/v1/u/matches/403?_it=amazon",
+      "ct": "application/javascript"
+    },
+    {
+      "status": 200,
+      "url": "https://id.hadron.ad.gt/v1/hadron.json?_it=amazon&partner_id=403&sync=0&domain=poe.ninja&url=https://poe.ninja/poe1/builds/mirage/character/Brainwar-1546/Brain%E3%86%8D?i=0&search=class%3DChieftain%26skills%3DRighteous%2BFire&v=06",
+      "ct": "application/json; charset=utf8"
+    },
+    {
+      "status": 200,
+      "url": "https://cdn.hadronid.net/hadron.js?partner_id=403&sync=1&url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire",
+      "ct": "text/plain"
+    },
+    {
+      "status": 302,
+      "url": "https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001776114647-Q0YIWW57-GTQN",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&adnxs_id=$UID&gdpr=0",
+      "ct": "image/gif"
+    },
+    {
+      "status": 302,
+      "url": "https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0",
+      "ct": "text/plain"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/user/html/pbs_sync?gdpr=&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fpbs.intergient.com%2Fsetuid%3Fbidder%3Dvidazoo%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24%7BuserId%7D&gpp=&gpp_sid=",
+      "ct": "text/html"
+    },
+    {
+      "status": 302,
+      "url": "https://ad.360yield.com/ul_cb/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0",
+      "ct": "text/plain"
+    },
+    {
+      "status": 302,
+      "url": "https://eb2.3lift.com/getuid?gdpr=&gdpr_consent=&redir=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dtriplelift%26userId%3D$UID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001776114647-Q0YIWW57-GTQN&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://p.ad.gt/api/v1/p/403",
+      "ct": "application/javascript"
+    },
+    {
+      "status": 302,
+      "url": "https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26auid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0",
+      "ct": "text/plain; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://u.openx.net/w/1.0/cm?cc=1&id=4241c706-9fd2-4ae4-b2d7-c9f8d34e773c&ph=f4cc9fb1-057b-4e7a-b393-325ee9109574&gdpr=&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dopenx%26userId%3D%7BOPENX_ID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/html"
+    },
+    {
+      "status": 302,
+      "url": "https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://us-u.openx.net/w/1.0/cm?id=fba3d144-1026-4d31-a758-943b9545e305&gdpr=&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dopenxut%26userId%3D%7BOPENX_ID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/plain; charset=utf-8"
+    },
+    {
+      "status": 307,
+      "url": "https://ap.lijit.com/pixel?gdpr=&gdpr_consent=&redir=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dsovrn%26userId%3D%24UID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": ""
+    },
+    {
+      "status": 301,
+      "url": "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html?p=12776",
+      "ct": ""
+    },
+    {
+      "status": 301,
+      "url": "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html?p=vidazoo&endpoint=us-east",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://secure.adnxs.com/getuid?https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dappnexus%26userId%3D%24UID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D&gdpr=&gdpr_consent=",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=triplelift&userId=177301899214912842686&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 302,
+      "url": "https://pixel.tapad.com/idsync/ex/receive/check?partner_id=3185&partner_device_id=AU1D-0100-001776114647-Q0YIWW57-GTQN&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://u.openx.net/w/1.0/cm?cc=1&id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001776114647-Q0YIWW57-GTQN%26auid%3DAU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0",
+      "ct": "image/gif"
+    },
+    {
+      "status": 302,
+      "url": "https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&uid=[UID]&gdpr=0",
+      "ct": "text/plain; charset=utf8"
+    },
+    {
+      "status": 302,
+      "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=tapad&ttd_tpi=1&ttd_puid=79d7adc9-755a-4c66-8b1a-a3bac8183bb2%252Chttps%25253A%25252F%25252Fids.ad.gt%25252Fapi%25252Fv1%25252Ftapad_match%25253Fid%25253DAU1D-0100-001776114647-Q0YIWW57-GTQN%252526tapad_id%25253D79d7adc9-755a-4c66-8b1a-a3bac8183bb2%252C&gdpr=0&gdpr_consent=",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://image2.pubmatic.com/AdServer/UCookieSetPug?ird=1&rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://us-u.openx.net/w/1.0/cm?cc=1&id=fba3d144-1026-4d31-a758-943b9545e305&gdpr=&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dopenxut%26userId%3D%7BOPENX_ID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/html"
+    },
+    {
+      "status": 302,
+      "url": "https://cs.media.net/cksync?cs=30&type=vdz&gdpr=&gdpr_consent=&us_privacy=&redirect=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dmedianet%26userId%3D%3Cvsid%3E%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=sharthrough&userId=3c0e491b-2209-4005-a2b5-4600dad00db4",
+      "ct": "image/avif"
+    },
+    {
+      "status": 302,
+      "url": "https://ssp-sync.criteo.com/user-sync/redirect?profile=342&gdpr_consent=&gdpr=&gpp=&gpp_sid=&us_privacy=&redir=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dcriteo%26userId%3D%24%7BCRITEO_USER_ID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D%26gpp%3D%26gpp_sid%3Dc",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://image8.pubmatic.com/AdServer/ImgSync?p=160318&gdpr=&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dpubmaticut%26userId%3D%23PMUID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 302,
+      "url": "https://image8.pubmatic.com/AdServer/ImgSync?p=159988&gdpr=&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dpubmatics2s%26userId%3D%23PMUID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 307,
+      "url": "https://bb.lijit.com/pixel?gdpr=&gdpr_consent=&redir=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dsovrn%26userId%3D%24UID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D&sovrn_retry=true",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://x.bidswitch.net/check_uuid/https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dgrid%26userId%3D%24%7BBSW_UUID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D?gdpr=&gdpr_consent=&us_privacy=&uid=${BSW_UUID}&cookie_age=${COOKIE_AGE}",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://pixel.tapad.com/idsync/ex/receive?partner_id=1830&partner_device_id=7a6f4102-9e3b-4878-8adc-483507c4239c&ttd_puid=79d7adc9-755a-4c66-8b1a-a3bac8183bb2%2Chttps%253A%252F%252Fids.ad.gt%252Fapi%252Fv1%252Ftapad_match%253Fid%253DAU1D-0100-001776114647-Q0YIWW57-GTQN%2526tapad_id%253D79d7adc9-755a-4c66-8b1a-a3bac8183bb2%2C",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://image8.pubmatic.com/AdServer/ImgSync?p=160318&gdpr=&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dpubmaticut%26userId%3D%23PMUID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D&rdf=1",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 302,
+      "url": "https://image8.pubmatic.com/AdServer/ImgSync?p=159988&gdpr=&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dpubmatics2s%26userId%3D%23PMUID%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D&rdf=1",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=openxut&userId=92915839-a077-4c4b-87d4-fe2c2c64e6cf&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=medianet&userId=4191162455213349000V10&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 204,
+      "url": "https://tr.blismedia.com/v1/api/sync/openx",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=unruly&userId=OPTOUT",
+      "ct": "image/avif"
+    },
+    {
+      "status": 302,
+      "url": "https://x.bidswitch.net/ul_cb/check_uuid/https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dgrid%26userId%3D%24%7BBSW_UUID%7D%26gdpr%3D%26gdpr_consent%3D%26us_privacy%3D?gdpr=&gdpr_consent=&us_privacy=&uid=${BSW_UUID}&cookie_age=${COOKIE_AGE}",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=sovrn&userId=Mfw2ALZHxW_7oC0EQY60wPSX&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/t_match?tdid=7a6f4102-9e3b-4878-8adc-483507c4239c&id=AU1D-0100-001776114647-Q0YIWW57-GTQN",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/amo_match?turn_id=8970498434062260603&id=AU1D-0100-001776114647-Q0YIWW57-GTQN",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/g_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0&google_gid=CAESELdhEzdtVjBEUhnA4G1hZkM&google_cver=1",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/impr_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&impr_uid=7de2af4a-c705-491f-8322-360a68f53bf1",
+      "ct": "image/gif"
+    },
+    {
+      "status": 302,
+      "url": "https://sync.ottadvisors.com/6f0476ca45e1d6b67e3ee8d57532a022.gif?&us_privacy=&gdpr=&gdpr_consent=&gpp=&gpp_sid=&puid=5332eb15-59f3-dce9-46c1-ca85bb620e3d&redir=https%3A%2F%2Fsync.cootlogix.com%2Fapi%2Fcookie%3FpartnerId%3Dott%26userId%3D%5BUID%5D%26gdpr%3D%5BGDPR%5D%26gdpr_consent%3D%5BGDPR_CONSENT%5D%26us_privacy%3D%5BCCPA%5D%26coppa%3D%5BCOPPA%5D%26gpp%3D%5BGPP%5D%26gpp_sid%3D%5BGPP_SID%5D",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=grid&userId=234269d3-86ba-4b57-8d26-bd72f19cb00d&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=ott&userId=a156e913-1f7b-4883-b730-ac9166c79d0f&gdpr=[GDPR]&gdpr_consent=[GDPR_CONSENT]&us_privacy=[CCPA]&coppa=[COPPA]&gpp=[GPP]&gpp_sid=[GPP_SID]",
+      "ct": "image/avif"
+    },
+    {
+      "status": 204,
+      "url": "https://pixels.ad.gt/api/v1/getpixels?tagger_id=b9044c4173dce021f2240ffd039cc5d4&url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&code=%27none%27",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=criteo&userId=k-w4fiVle8ayieSPI0BzzznjYORTRLVFRh-RgiQw&gdpr=&gdpr_consent=&us_privacy=&gpp=&gpp_sid=c",
+      "ct": "image/avif"
+    },
+    {
+      "status": 204,
+      "url": "https://a.ad.gt/api/v1/collect",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/pbm_match?pbm=618C2C64-4DB4-4563-8B03-EECE8BA4F896&id=AU1D-0100-001776114647-Q0YIWW57-GTQN",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/tapad_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&tapad_id=79d7adc9-755a-4c66-8b1a-a3bac8183bb2",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN&uid=7c299f68-0f1c-4ddf-9920-2873d1591cbf&gdpr=0",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids.ad.gt/api/v1/openx?openx_id=f85f531d-def7-421c-bb6d-d88bba1d2a79&id=AU1D-0100-001776114647-Q0YIWW57-GTQN&auid=AU1D-0100-001776114647-Q0YIWW57-GTQN&gdpr=0",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001776114647-Q0YIWW57-GTQN",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=pubmatics2s&userId=618C2C64-4DB4-4563-8B03-EECE8BA4F896&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://securepubads.g.doubleclick.net/gampad/ads?pvsid=4011212348778051&correlator=3766942091278687&eid=31097783%2C31097787&output=ldjh&gdfp_req=1&vrg=202604070101&ptt=17&impl=fifs&gdpr=0&iu_parts=154013155%3A21677139999%2C1025368%2C75182%2C1025368-w%3A75182-bottom_rail%2C1025368-w%3A75182-bottom_rail-ROS%2C1025368-w%3A75182-desktop_leaderboard%2C1025368-w%3A75182-desktop_leaderboard-ROS&enc_prev_ius=%2F0%2F1%2F2%2F3%2F4%2C%2F0%2F1%2F2%2F5%2F6&prev_iu_szs=1x6%7C320x50%7C728x90%7C970x90%7C320x100%2C728x90%7C970x90&ifi=1&dids=pw-oop-bottom_rail~leaderboard_atf&adfs=3709570492~855044529&sfv=1-0-45&eri=1&sc=1&cookie_enabled=1&abxe=1&dt=1776114647297&lmt=1776114525&adxs=38%2C276&adys=4025%2C173&biw=1280&bih=720&scr_x=0&scr_y=0&btvi=1%7C0&ucis=1%7C2&oid=2&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&u_tz=-240&dmc=8&bc=31&nvt=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTQ1LjAuNzYzMi42IixudWxsLDAsbnVsbCwiNjQiLFtbIk5vdDpBLUJyYW5kIiwiOTkuMC4wLjAiXSxbIkhlYWRsZXNzQ2hyb21lIiwiMTQ1LjAuNzYzMi42Il0sWyJDaHJvbWl1bSIsIjE0NS4wLjc2MzIuNiJdXSwwXQ..&url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&vis=1&psz=1280x4025%7C728x0&msz=1204x-1%7C728x-1&fws=4%2C4&ohw=1280%2C1280&a3p=EjQKCnB1YmNpZC5vcmcSJGRjNTE2MTFhLTVhMGEtNDE4MS1hZDQzLTk5Njk5ZDFmNzAxZFgBEp0BCgpjcml0ZW8uY29tEowBanhqZEFsOUphVWhWYVNVeVFtTkVWbk5XWm1odWFHNUNhMjVaYURoRkpUSkdibXBWWVRSM05VRmlTV1ZQSlRKQ2EyWkpjSEZEZW01b1JWbHZaMjE1UzJWa1FuSkJiMEV6UlZOME9HOUhPV2gwU2tNd1JYbE1KVEpDUWtVMlIzUkRhRnBuSlRORUpUTkVYARLYAQoOZXNwLmNyaXRlby5jb20SvAFDeUkyY2w5M0pUSkdlRmRqYVhwNWJtMWxPRUpWWTFwdlIwRnBNV0kwV0dVMU0ydEpZMk5xVkU5VU1rWWxNa1pIWTBWdFJVTmFkRlZJUjBoalNXTTBhbXB1YzBSVmN5VXlSazFKVTA1aWJESXhSSGhZUzIwd09XZFpaRTVsY1VwSFZFb3pTV3cwZERKMlNtMUVjRlIyUmlVeVFqQm5hbXd6UmpGVmQzTjVWSGxhTWtKMFVXaHlRbk42ZDJOYRiI_rrF2DNIABIYCgl5YWhvby5jb20Ygf66xdgzSABSAghvEhkKCnVpZGFwaS5jb20YnPy6xdgzSABSAghqEhQKBW9wZW54GP_9usXYM0gAUgIIbxIXCghydGJob3VzZRib_LrF2DNIAFICCGQSUwoNY3J3ZGNudHJsLm5ldBJAM2EzODJiYzcxMTRkMWM3NDVhNmU0MDBmYjU0NDE4NWNhMDJjOTU2ZTAzMjFmNmMzN2YzNWFlMzY0ZDdhZTZjZlgB&dlt=1776114646001&idt=296&prev_scp=pos%3DFIXED%26slot_id%3Dpw-oop-bottom_rail%26refresh%3Dfalse%26amazonBid%3Dfalse%26custom_path%3DROS%26lld_id%3D23e6aed82314410c84dc25c280306b6614646474%26price_floor%3D0.31%26amznbid%3D1%26amznp%3D1%26in_view%3Dtrue%7Cpos%3Datf%26slot_id%3Dleaderboard_atf%26refresh%3Dfalse%26amazonBid%3Dfalse%26custom_path%3DROS%26lld_id%3D6fef6ff06d6746ad9ae865a8b2b671de14646476%26takeover%3Dtrue%26price_floor%3D0.26%26amznbid%3D1%26amznp%3D1&cust_params=pf_src%3Dml%26salad%3Dchef%26dd%3Dmango%26di%3Dgrape%26vd%3Dmango%26vi%3Dgrape%26sitecont_cat%3Dgames_hardcore%252Cvideo_gaming%26tyche_code%3DV.20260406.1%26pageos_code%3DV.20260406.1%26config_id%3D1025368_75182_primary_config%26hour%3D17%26day%3DMonday%26OS%3DWindows%252010%26browser%3DChrome%2520145%26pagecount%3D1%26window_width%3D1250%26window_height%3D700%26screen_orientation%3Dlandscape%26website_id%3D75182%26pub_id%3D1025368%26refresh_count%3D0%26tyche_version%3DV.20260406.1%26ab_test%3Dna_A%26ad_clicker%3Dfalse%26page_focus%3Dtrue%26li-module-enabled%3Dt1-e0&adks=801679845%2C2490580130&frm=20&eoidce=1&gblpids=%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-bottom_rail%2F1025368-w%3A75182-bottom_rail-ROS~%2F154013155%2C21677139999%2F1025368%2F75182%2F1025368-w%3A75182-desktop_leaderboard%2F1025368-w%3A75182-desktop_leaderboard-ROS%23leaderboard_atf&pb_szs=320x50%7C728x90%7C970x90%7C320x100~728x90%7C970x90&pgls=CAk.&pbbce=1",
+      "ct": "text/plain; charset=UTF-8"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/sync/iframe/?cid=&gdpr=0&gdpr_consent=&us_privacy=&coppa=0",
+      "ct": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "https://fid.agkn.com/f?apiKey=2104320612&r=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&r=http%3A%2F%2Flocalhost%3A10000%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D",
+      "ct": "application/javascript;charset=iso-8859-1"
+    },
+    {
+      "status": 200,
+      "url": "https://id5-sync.com/api/config/prebid",
+      "ct": "application/json;charset=UTF-8"
+    },
+    {
+      "status": 301,
+      "url": "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html?p=rise_engage&endpoint=us-east",
+      "ct": ""
+    },
+    {
+      "status": 307,
+      "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=31738b413df08412546b5abf6d1679bf86a66c4e2c3a981de869c2d409348e93791426b5417dce21&_=2",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://hbx.media.net/cksync.php?cs=1&type=pbs&ovsid=%7B%7BAPID%7D%7D&bidder=medianet&gdpr=0&gdpr_consent=&us_privacy=[US_PRIVACY]&redirect=https%3A%2F%2Fcs.yellowblue.io%2Fcs%3Faid%3D11585%26id%3D%3Cvsid%3E&gpp=[GPP]&gpp_sid=[GPP_SID]",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 301,
+      "url": "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html?p=gumgum",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://ssbsync.smartadserver.com/api/sync?callerId=15&redirectUri=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dsad%26i%3D%5Bssb_sync_pid%5D&gdpr=0&gdpr_consent=",
+      "ct": ""
+    },
+    {
+      "status": 301,
+      "url": "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html?p=pbs-Playwire&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": ""
+    },
+    {
+      "status": 307,
+      "url": "https://tr.blismedia.com/v1/api/sync/pubmatic?&gdpr=0&gdpr_consent=&us_pricacy=",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://www.temu.com/api/adx/cm/pixel-pubmatic?id=618C2C64-4DB4-4563-8B03-EECE8BA4F896&gdpr=0&gdpr_consent=&us_privacy=",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=31738b413df08412546b5abf6d1679bf86a66c4e2c3a981de869c2d409348e93791426b5417dce21&_=2",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://www.temu.com/api/adx/cm/pixel-pubmatic?id=618C2C64-4DB4-4563-8B03-EECE8BA4F896&gdpr=0&gdpr_consent=&us_privacy=",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://www.temu.com/api/adx/cm/pixel-sonobi?id=7c299f68-0f1c-4ddf-9920-2873d1591cbf&redir=https%3A%2F%2Fsync.go.sonobi.com%2Fus.gif%3Fnw%3Dtu%26nuid%3D7c299f68-0f1c-4ddf-9920-2873d1591cbf",
+      "ct": ""
+    },
+    {
+      "status": 302,
+      "url": "https://capi.connatix.com/us/pixel?puid=7c299f68-0f1c-4ddf-9920-2873d1591cbf&pId=43&gdpr_consent=&callback=&us_privacy=",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://capi.connatix.com/us/pixel?puid=7c299f68-0f1c-4ddf-9920-2873d1591cbf&pId=43&gdpr_consent=&callback=&us_privacy=&final=true",
+      "ct": "image/gif"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=rubiconut&userId=MNXOSV4Y-S-7V3V",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://sync.cootlogix.com/api/cookie?partnerId=rubicon&userId=MNXOSV4Y-S-7V3V",
+      "ct": "image/avif"
+    },
+    {
+      "status": 200,
+      "url": "https://capi.connatix.com/us/pixel?puid=MNXOSV4Y-S-7V3V&pId=11&gdpr=&gdpr_consent=&us_privacy=",
+      "ct": "text/plain;charset=UTF-8"
+    },
+    {
+      "status": 302,
+      "url": "https://www.temu.com/api/adx/cm/pixel-opera?adx_uid=27e76c2c6774526&gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Ft.oa.opera.com%2Fsync%3Fvendor%3D60369%26pubid%3Dpub8730968190912%26gdpr%3D0%26consent%3D%26us_privacy%3D%26custom_data%3D",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "status": 204,
+      "url": "https://api.btloader.com/pv?nlf=false&tid=p40ZPZ526-oQD7iVQB-9d88aebdf9&sid=0SKMdiPoX-XSsOO0YCN9-9d88aebdf9&cv=2.1.186-5-gb7ec539&upapi=true",
+      "ct": ""
+    },
+    {
+      "status": 200,
+      "url": "https://api.btloader.com/country?o=5150306120761344",
+      "ct": "application/json"
+    }
+  ],
+  "dom": {
+    "title": "Builds - Brainㆍ - Path of Exile 1 - poe.ninja",
+    "url": "https://poe.ninja/poe1/builds/mirage/character/Brainwar-1546/Brain%E3%86%8D?i=0&search=class%3DChieftain%26skills%3DRighteous%2BFire",
+    "links": [
+      {
+        "text": "poe.ninja",
+        "href": "/"
+      },
+      {
+        "text": "Economy",
+        "href": "/poe1/economy/mirage/currency"
+      },
+      {
+        "text": "Builds",
+        "href": "/poe1/builds"
+      },
+      {
+        "text": "Atlas Trees",
+        "href": "/poe1/atlas-trees"
+      },
+      {
+        "text": "POE 2",
+        "href": "/poe2/builds"
+      },
+      {
+        "text": ".logo-discord_svg__st0{fill:#fff}",
+        "href": "https://discord.gg/7qSRyKdyre"
+      },
+      {
+        "text": "",
+        "href": "/support"
+      },
+      {
+        "text": "Log in",
+        "href": "/account"
+      },
+      {
+        "text": "Back to search",
+        "href": "/poe1/builds/mirage?class=Chieftain&skills=Righteous+Fire"
+      },
+      {
+        "text": "View Profile",
+        "href": "/poe1/profile/Brainwar-1546"
+      },
+      {
+        "text": "Brainwar#1546",
+        "href": "https://www.pathofexile.com/account/view-profile/Brainwar-1546/characters?characterName=Brain%E3%86%8D"
+      },
+      {
+        "text": "",
+        "href": "pob://poeninja/overview/code?account=Brainwar-1546&name=Brain%25E3%2586%258D&overview=mirage&type=exp"
+      },
+      {
+        "text": "Equipment",
+        "href": "#equipment"
+      },
+      {
+        "text": "Stats",
+        "href": "#stats"
+      },
+      {
+        "text": "Passive tree",
+        "href": "#tree"
+      },
+      {
+        "text": "Open",
+        "href": "/poe1/builds/mirage/character/Brainwar-1546/Brain%E3%86%8D/passive-tree"
+      },
+      {
+        "text": "Skills",
+        "href": "#skills"
+      },
+      {
+        "text": "Account",
+        "href": "/account"
+      },
+      {
+        "text": "Support the site",
+        "href": "/support"
+      },
+      {
+        "text": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "text": "Discord .logo-discord_svg__st0{fill:#fff}",
+        "href": "https://discord.gg/7qSRyKdyre"
+      },
+      {
+        "text": "Statistics",
+        "href": "/stats"
+      },
+      {
+        "text": "Data dumps",
+        "href": "/poe1/data"
+      },
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "text": "",
+        "href": "https://www.playwire.com/contact-direct-sales"
+      },
+      {
+        "text": "Advertise on this site",
+        "href": "https://www.playwire.com/contact-direct-sales"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "attrs": [
+          [
+            "type",
+            "button"
+          ],
+          [
+            "class",
+            "text-coolgrey-400 hover:text-coolgrey-200 cursor-pointer transition-colors"
+          ],
+          [
+            "aria-label",
+            "Copy to clipboard"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Copy",
+        "attrs": [
+          [
+            "class",
+            "button"
+          ],
+          [
+            "title",
+            "Copy Path of Building item code"
+          ],
+          [
+            "data-variant",
+            "plain"
+          ],
+          [
+            "data-size",
+            "xsmall"
+          ],
+          [
+            "style",
+            "padding: var(--s1) !important; background-color: hsla(var(--emerald-800),var(--opacity-100)); border-radius: var(--rounded-sm);"
+          ]
+        ]
+      },
+      {
+        "text": "Enlarge",
+        "attrs": [
+          [
+            "class",
+            "button hidden! cursor-nwse-resize lg:inline-grid!"
+          ],
+          [
+            "data-variant",
+            "text"
+          ],
+          [
+            "data-size",
+            "small"
+          ]
+        ]
+      },
+      {
+        "text": "Keystones",
+        "attrs": [
+          [
+            "type",
+            "button"
+          ],
+          [
+            "class",
+            "flex cursor-pointer items-center gap-2"
+          ]
+        ]
+      },
+      {
+        "text": "Masteries",
+        "attrs": [
+          [
+            "type",
+            "button"
+          ],
+          [
+            "class",
+            "flex cursor-pointer items-center gap-2"
+          ]
+        ]
+      }
+    ],
+    "copyEls": [],
+    "scriptSnips": [
+      "(function(){const contentGroup = \"poe1/Build Character\";\n\n    window.dataLayer = window.dataLayer || [];\n    function gtag() {\n        window.dataLayer.push(arguments);\n    }\n    gtag(\"js\", new Date());\n    gtag(\"config\", \"G-KP9BFRZBHE\", {\n        content_group: contentGroup,\n    });\n})();"
+    ],
+    "htmlHead": "<html lang=\"en\"><head><script async=\"\" src=\"https://cdn.hadronid.net/hadron.js?partner_id=403&amp;sync=1&amp;url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire\"></script><script async=\"\" defer=\"\" src=\"https://launchpad.privacymanager.io/latest/launchpad.bundle.js\"></script><script type=\"text/javascript\" async=\"\" src=\"https://cdn.intergient.com/pageos/V.20260406.1/videoPlayers/ima-based-player.js\"></script><style id=\"react-aria-pressable-style\">@layer {\n  [data-react-aria-pressable] {\n    touch-action: pan-x pan-y pinch-zoom;\n  }\n}</style><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/favicons/android-icon-192x192.png\"><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicons/favicon-32x32.png\"><link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"/favicons/favicon-96x96.png\"><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicons/favicon-16x16.png\"><title>Builds - Brainㆍ - Path of Exile 1 - poe.ninja</title><meta name=\"description\" content=\"Brainㆍ, level 100 Chieftain in the Mirage league.\"><link rel=\"canonical\" href=\"http://localhost:10000/poe1/builds/mirage/character/Brainwar-1546/Brainㆍ\"><meta property=\"og:title\" content=\"Builds - Brainㆍ - Path of Exile 1 - poe.ninja\"><meta property=\"og:description\" content=\"Brainㆍ, level 100 Chieftain in the Mirage league.\"><meta property=\"og:url\" content=\"http://localhost:10000/poe1/builds/mirage/character/Brainwar-1546/Brainㆍ\"><meta property=\"og:image\" content=\"https://assets.poe.ninja/poe1/classes/chieftain.webp\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:site_name\" content=\"poe.ninja\"><meta name=\"twitter:card\" content=\"summary\"><meta name=\"twitter:title\" content=\"Builds - Brainㆍ - Path of Exile 1 - poe.ninja\"><meta name=\"twitter:description\" content=\"Brainㆍ, level 100 Chieftain in the Mirage league.\"><meta name=\"twitter:image\" content=\"https://assets.poe.ninja/poe1/classes/chieftain.webp\"><meta name=\"twitter:domain\" content=\"poe.ninja\"><meta name=\"twitter:url\" content=\"http://localhost:10000/poe1/builds/mirage/character/Brainwar-1546/Brainㆍ\"><!-- META --><style>\n            :root {\n                --background: hsla(204, 25%, 3%);\n                --background-image: url(/poe1-assets/images/bg2.jpg);\n            }\n\n            body {\n                background: linear-gradient(transparent 100vh, var(--background) 150vh, hsl(204, 24%, 5%)),\n                    var(--background);\n            }\n\n            body::after {\n                content: '';\n                position: absolute;\n                top: 0;\n                left: 0;\n                width: 100%;\n                height: 150%;\n                z-index: -1;\n                background-image: linear-gradient(177deg, transparent 30vh, var(--background) 150vh),\n                    var(--background-image);\n                background-repeat: no-repeat;\n                background-size: cover;\n                will-change: transform;\n            }\n    </style><script src=\"https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Fpoe.ninja%2Fpoe1%2Fbuilds%2Fmirage%2Fcharacter%2FBrainwar-1546%2FBrain%25E3%2586%258D%3Fi%3D0%26search%3Dclass%253DChieftain%2526skills%253DRighteous%252BFire&amp;ref=&amp;_it=amazon&amp;partner_id=403\"></script><script type=\"text/javascript\" async=\"\" src=\"//carbon-cdn.ccgateway.net/script?id=poe.ninja&amp;parentId=5bb3e20859\"></script><script async=\"\" src=\"https://c.amazon-adsystem.com/aax2/apstag.js\" id=\"pw_aps_tag\"></script><script async=\"\" src=\"https://www.googletagmanager.com/gtag/js?id=G-KP9BFRZBHE\"></script> <script>(function(){const contentGroup = \"poe1/Build Character\";\n\n    window.dataLayer = window.dataLayer || [];\n    function gtag() {\n        window.dataLayer.push(arguments);\n    }\n    gtag(\"js\", new Date());\n    gtag(\"config\", \"G-KP9BFRZBHE\", {\n        content_group: contentGroup,\n    });\n})();</script><script data-cfasync=\"false\">(function(){const disabledUnits = [];\n\n    function loadScript(src) {\n        const script = document.createElement(\"script\");\n        script.src = src;\n        script.async = true;\n        document.head.appendChild(script);\n    }\n\n    window.ramp = window.ramp || {};\n    window.ramp.que = window.ramp.que || [];\n    window.ramp.passiveMode = true;\n\n    if (disabledUnits && disabledUnits.length > 0) {\n        window.ramp.forceUnits = disabledUnits.map(unit => ({ unit, force: 'off' }));\n    }\n\n    const getAdLayout = () => {\n        const width = window.innerWidth;\n        const units = [\n            { type: \"bottom_rail\" },\n            { type: \"corner_ad_video\" },\n            { type: \"sticky_sidebar\" },\n        ];\n\n        let key;\n\n        if (width <= 768) {\n            key = \"mobile\";\n            units.push({ selectorId: \"leaderboard-top\", type: \"med_rect_atf\" });\n            units.push({ selectorId: "
+  }
+}

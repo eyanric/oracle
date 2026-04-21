@@ -1,0 +1,65 @@
+# ORACLE — oracle_config.toml
+# Example configuration. Copy and edit as needed.
+# CLI flags always override these values.
+
+[oracle]
+# League to analyze (use poe.ninja slug: "Mirage", "MirageHC", "Standard", etc.)
+league = "Mirage"
+
+# Poe.ninja first result page is capped to 100 builds per filter set.
+# ORACLE always uses that fixed sample size.
+
+# Cache file path (relative to where you run oracle)
+cache_path = ".oracle_cache.db"
+
+# Cache TTL in seconds.  86400 = 1 day. Ladder data rotates daily.
+cache_ttl = 86400
+
+[filters]
+# Character class to filter on.  Must match poe.ninja class name exactly.
+# Examples: "Chieftain", "Elementalist", "Champion", "Inquisitor", "Pathfinder"
+character_class = "Chieftain"
+
+# Skills to filter on.  Can specify multiple (all must be present — AND logic).
+skills = ["Righteous Fire"]
+
+[output]
+# Default output format: "terminal", "json", "csv"
+format = "terminal"
+
+# Directory for saved reports (used when --output json/csv without --out-file)
+results_dir = "results"
+
+# Number of rows shown in the terminal leaderboard table
+top_n = 25
+
+[mcp]
+# Run PoB MCP enrichment as the primary analysis source.
+enabled = true
+
+# Number of concurrent Node.js pob-mcp workers.
+pool_size = 4
+
+# When true, only pob-mcp-enriched builds are scored.
+require_for_scoring = true
+
+[metrics.weights]
+# Weights must sum to 1.0
+#
+#  survivability  EHP (life/ES adjusted for defences), resistances, block/suppress
+#  dps            Main skill DPS, DoT DPS
+#  speed          Movement speed, having a movement skill
+#  consistency    How similar the build is to the top-quartile consensus
+survivability = 0.40
+dps           = 0.35
+speed         = 0.10
+consistency   = 0.15
+
+# ── Optional: GGG OAuth credentials ─────────────────────────────────────────
+# Only required when --source ggg or --source both.
+# Allows fetching character items/passives from the official API.
+# Register an app at: https://www.pathofexile.com/developer/docs
+#
+# [ggg]
+# client_id     = "your_client_id"
+# client_secret = "your_client_secret"

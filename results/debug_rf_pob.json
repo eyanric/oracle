@@ -1,0 +1,467 @@
+{
+  "optimal": {
+    "main_skill": "",
+    "support_gems": [],
+    "items_by_slot": {},
+    "keystones": [],
+    "ascendancy": [],
+    "passive_nodes_count": 0,
+    "craft_priorities": {},
+    "expected_survivability": {
+      "life": 0,
+      "energy_shield": 0,
+      "armour": 0,
+      "evasion": 0,
+      "effective_hp": 0
+    },
+    "expected_dps": {
+      "total_dps": 0.0,
+      "main_skill": ""
+    },
+    "expected_economy": {
+      "total_cost_chaos": 0,
+      "tier": "budget"
+    },
+    "rationale": [],
+    "based_on_builds": 5
+  },
+  "population": {
+    "count": 20,
+    "mean_life": 0.0,
+    "median_life": 0.0,
+    "mean_es": 0.0,
+    "mean_ehp": 0.0,
+    "mean_dps": 0.0,
+    "median_dps": 0.0,
+    "mean_cost_chaos": 0.0,
+    "median_cost_chaos": 0.0,
+    "top_skills": [],
+    "top_ascendancy_nodes": [],
+    "top_items_by_slot": {},
+    "top_rare_bases_by_slot": {},
+    "top_mods_by_slot": {},
+    "node_heatmap": {}
+  },
+  "leaderboard": [
+    {
+      "character": "Brain\u318d",
+      "account": "Brainwar-1546",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 1,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Kimchi_NeilArmstrong",
+      "account": "\ubb35\uc740\uc9c0\uae40\uce58\ucc1c2-7878",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 2,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Meowshiro",
+      "account": "ShairoNN-4081",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 3,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "GeayuMirage",
+      "account": "Geayukari31-5450",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 4,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "BoTzMirage",
+      "account": "BoTz_-5169",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 5,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "julybyday",
+      "account": "Chicken-3209",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 6,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "RFyippeeeeeeeeeeeeeeeee",
+      "account": "Hope-4551",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 7,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Fourtywindowshopper",
+      "account": "Fourty3-6301",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 8,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Winter_Mirage_RF",
+      "account": "coke_sis-0823",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 9,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Yenma_Mirage",
+      "account": "ArthurPendragon57-7682",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 10,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "Valakos_Eier",
+      "account": "ps85-4960",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 11,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "YARFM",
+      "account": "Miser-3719",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 12,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "OsakoTamusho",
+      "account": "yHeavyMetal-1381",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 13,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "\uad00\uce21\uae30",
+      "account": "ehdgjsid-4812",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 14,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "DisabledXhongi",
+      "account": "kasar_dobi-3915",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 15,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "xDxRF_________________V",
+      "account": "MaypletackSSS-3158",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 16,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "BuffedCopium",
+      "account": "Ahonen-1217",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 17,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "ExorzonBringBackHarbies",
+      "account": "Exorzon-6416",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 18,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "\uc5ed\uc2dc\uce58\ubd95\uc774\uc9c0",
+      "account": "Frenari-0571",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 19,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    },
+    {
+      "character": "mirageRFguy",
+      "account": "ZeroCreatureOne-5889",
+      "class": "Chieftain",
+      "level": 100,
+      "rank": 20,
+      "score": {
+        "total": 0.45,
+        "survivability": 0.5,
+        "dps": 0.5,
+        "speed": 0.5,
+        "economy": 0.5,
+        "consistency": 0.0
+      },
+      "main_skill": null,
+      "life": null,
+      "energy_shield": null,
+      "effective_hp": null,
+      "dps": null,
+      "cost_chaos": null
+    }
+  ]
+}
