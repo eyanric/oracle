@@ -1,11 +1,18 @@
 import { app, BrowserWindow, shell, ipcMain } from 'electron'
 import { join } from 'path'
+import { mkdirSync } from 'fs'
 import log from 'electron-log'
 import { registerIpcHandlers } from './ipc'
 import { SettingsService } from './settings-service'
 
 log.transports.file.level = 'info'
 log.transports.console.level = 'info'
+
+// Keep Chromium session/cache files out of OneDrive-synced folders where file
+// locking can cause cache move/create failures on Windows.
+const sessionDataPath = join(app.getPath('temp'), 'oracle-electron-session')
+mkdirSync(sessionDataPath, { recursive: true })
+app.setPath('sessionData', sessionDataPath)
 
 let mainWindow: BrowserWindow | null = null
 
