@@ -74,10 +74,23 @@ async def enrich_builds_with_mcp(
                             return False
                 return False
 
-            results = await asyncio.gather(*[_process(b) for b in targets])
-            enriched = sum(results)
+            total = len(targets)
+            tasks = [asyncio.create_task(_process(b)) for b in targets]
+            enriched = 0
+            for index, task in enumerate(asyncio.as_completed(tasks), start=1):
+                if await task:
+                    enriched += 1
+                if index % 10 == 0 or index == total:
+                    log.info(
+                        "pob-mcp progress: %d/%d processed (%d enriched)",
+                        index,
+                        total,
+                        enriched,
+                    )
             if enriched < len(targets):
                 log.warning("pob-mcp enriched %d/%d builds", enriched, len(targets))
+            else:
+                log.info("pob-mcp enriched %d/%d builds", enriched, len(targets))
             return enriched
 
     except MCPError as exc:

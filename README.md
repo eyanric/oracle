@@ -39,6 +39,12 @@ pip install -e .
 # Install Playwright browsers
 playwright install chromium
 
+# Build the local pob-mcp server used by analysis
+cd pob-mcp
+npm install
+npm run build
+cd ..
+
 # Analyze top Righteous Fire Chieftain builds in Mirage league
 oracle analyze \
   --league "Mirage" \

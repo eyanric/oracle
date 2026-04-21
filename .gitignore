@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local cache/output
+.oracle_cache/
+results/*.json
+results/*.csv
+
+# Node / Electron
+**/node_modules/
+ui/dist/
+ui/out/
+ui/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Playwright
+playwright-report/
+test-results/
+
+# Local scratch files
+tmp_*.py
+_temp_run_script.py
+
+# OS/editor
+.DS_Store
+Thumbs.db
