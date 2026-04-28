@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 from typing import Optional
 
-_NUM_RE = re.compile(r"(?<![a-zA-Z%+])\d+\.?\d*(?![a-zA-Z%])")
+_NUM_RE = re.compile(r"[-+]?\d+\.?\d*")
 
 
 class ItemSlot(str, Enum):

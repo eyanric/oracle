@@ -316,6 +316,40 @@ class PoBParser:
 
         return result
 
+    def parse_equipped_item_names(self) -> list[str]:
+        items_el = self._root.find("Items")
+        if items_el is None:
+            return []
+
+        item_set = items_el.find("ItemSet")
+        if item_set is None:
+            return []
+
+        equipped_ids: list[str] = []
+        for slot_el in item_set.findall("Slot"):
+            item_id = slot_el.get("itemId", "")
+            if item_id and item_id != "0":
+                equipped_ids.append(item_id)
+
+        item_by_id: dict[str, ET.Element] = {
+            item_el.get("id", ""): item_el
+            for item_el in items_el.findall("Item")
+            if item_el.get("id", "")
+        }
+
+        names: list[str] = []
+        for item_id in equipped_ids:
+            item_el = item_by_id.get(item_id)
+            if item_el is None:
+                continue
+            name, base_type = self._extract_item_name_base(item_el)
+            if name:
+                names.append(name)
+            if base_type and base_type != name:
+                names.append(base_type)
+
+        return names
+
     # ── Helpers ───────────────────────────────────────────────────────────────
 
     def _get_main_skill_name(self) -> str:
@@ -359,6 +393,42 @@ class PoBParser:
         return False
 
     @staticmethod
+    def _extract_item_name_base(item_el: ET.Element) -> tuple[str, str]:
+        text = (item_el.text or "").strip()
+        if not text:
+            return "", ""
+
+        lines = [l.rstrip() for l in text.splitlines()]
+        name = ""
+        base_type = ""
+
+        i = 0
+        while i < len(lines):
+            line = lines[i]
+            low = line.lower()
+            if low.startswith("rarity:"):
+                i += 1
+                if i < len(lines) and lines[i] and not lines[i].startswith("{"):
+                    name = lines[i]
+                    i += 1
+                if i < len(lines) and lines[i] and not lines[i].startswith("{") and not lines[i].startswith("Item Level"):
+                    base_type = lines[i]
+                break
+            i += 1
+
+        if not name and lines:
+            # Fallback for malformed/atypical items where Rarity line is absent.
+            for line in lines:
+                if line and not line.startswith("{") and line != "--------":
+                    name = line
+                    break
+
+        if not base_type:
+            base_type = name
+
+        return name, base_type
+
+    @staticmethod
     def _parse_item_element(item_el: ET.Element, slot: ItemSlot) -> Optional[Item]:
         """Parse a PoB <Item> element into an Item model."""
         # PoB item text is stored as the text content of the element
@@ -368,9 +438,8 @@ class PoBParser:
 
         lines = [l.rstrip() for l in text.splitlines()]
 
-        # First line is often the item name + base type
-        name = ""
-        base_type = ""
+        # Header lines typically include rarity + name + base type.
+        name, base_type = PoBParser._extract_item_name_base(item_el)
         rarity = "Normal"
         ilvl = 0
         quality = 0

@@ -94,6 +94,7 @@ export interface PopulationStats {
   top_skills: [string, number][]
   top_ascendancy_nodes: [string, number][]
   top_items_by_slot: Record<string, [string, number][]>
+  top_flask_types?: [string, number][]
   top_unique_item_mods_by_slot: Record<string, UniqueItemModGroup[]>
   node_heatmap?: Record<string, number>
 }

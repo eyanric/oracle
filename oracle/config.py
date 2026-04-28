@@ -104,6 +104,25 @@ class OracleConfig:
 _DEFAULT_CONFIG_FILE = Path("oracle_config.toml")
 
 
+def _as_str_list(value: object) -> list[str]:
+    if value is None:
+        return []
+    if isinstance(value, str):
+        cleaned = value.strip()
+        return [cleaned] if cleaned else []
+    if isinstance(value, (list, tuple, set)):
+        normalized: list[str] = []
+        for item in value:
+            if item is None:
+                continue
+            text = str(item).strip()
+            if text:
+                normalized.append(text)
+        return normalized
+    text = str(value).strip()
+    return [text] if text else []
+
+
 def load_config(config_file: Path | None = None) -> OracleConfig:
     """Load config from TOML file + environment overrides."""
     raw: dict = {}
@@ -138,13 +157,20 @@ def load_config(config_file: Path | None = None) -> OracleConfig:
         ).lower() != "false"
     )
 
+    class_name = (
+        filters_raw.get("class_name")
+        or filters_raw.get("character_class")
+        or filters_raw.get("class")
+        or ""
+    )
+
     filters = FilterConfig(
-        class_name=filters_raw.get("class", ""),
-        skills=filters_raw.get("skills", []),
-        support_gems=filters_raw.get("support_gems", []),
-        items=filters_raw.get("items", []),
-        passives=filters_raw.get("passives", []),
-        atlas=filters_raw.get("atlas", []),
+        class_name=str(class_name).strip(),
+        skills=_as_str_list(filters_raw.get("skills", [])),
+        support_gems=_as_str_list(filters_raw.get("support_gems", [])),
+        items=_as_str_list(filters_raw.get("items", [])),
+        passives=_as_str_list(filters_raw.get("passives", [])),
+        atlas=_as_str_list(filters_raw.get("atlas", [])),
         bandit=filters_raw.get("bandit", ""),
         pantheon_major=filters_raw.get("pantheon_major", ""),
         pantheon_minor=filters_raw.get("pantheon_minor", ""),

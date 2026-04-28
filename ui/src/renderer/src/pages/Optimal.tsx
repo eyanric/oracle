@@ -126,6 +126,7 @@ export default function Optimal(): JSX.Element {
     : []
   const flaskItemSlots = filteredUniqueItemSlots.filter(([slot]) => slot.startsWith('flask'))
   const otherUniqueItemSlots = filteredUniqueItemSlots.filter(([slot]) => !slot.startsWith('flask'))
+  const topFlaskTypes = population.top_flask_types ?? []
 
   return (
     <motion.div variants={pageVariants} initial="initial" animate="animate" exit="exit" transition={{ duration: 0.2 }}>
@@ -384,7 +385,7 @@ export default function Optimal(): JSX.Element {
                                   {item.mods.map((mod) => (
                                     <Stack key={mod.mod} direction="row" alignItems="center" justifyContent="space-between" sx={{ gap: 1 }}>
                                       <Typography variant="caption" sx={{ color: TEXT_SECONDARY, flex: 1 }}>
-                                        {mod.display}
+                                        {mod.mod}
                                       </Typography>
                                       <Typography variant="caption" sx={{ color: ORACLE_GOLD, fontWeight: 700, minWidth: 40, textAlign: 'right' }}>
                                         {(mod.frequency * 100).toFixed(0)}%
@@ -435,7 +436,7 @@ export default function Optimal(): JSX.Element {
                                   {item.mods.map((mod) => (
                                     <Stack key={mod.mod} direction="row" alignItems="center" justifyContent="space-between" sx={{ gap: 1 }}>
                                       <Typography variant="caption" sx={{ color: TEXT_SECONDARY, flex: 1 }}>
-                                        {mod.display}
+                                        {mod.mod}
                                       </Typography>
                                       <Typography variant="caption" sx={{ color: ORACLE_GOLD, fontWeight: 700, minWidth: 40, textAlign: 'right' }}>
                                         {(mod.frequency * 100).toFixed(0)}%
@@ -506,6 +507,42 @@ export default function Optimal(): JSX.Element {
                         </Grid>
                       ))}
                     </Grid>
+                  </Box>
+                </CardContent>
+              </Card>
+            </Grid>
+          )}
+
+          {topFlaskTypes.length > 0 && (
+            <Grid item xs={12} md={6}>
+              <Card>
+                <CardContent sx={{ p: 0 }}>
+                  <Typography variant="subtitle1" sx={{ px: 2.5, py: 1.75, borderBottom: `1px solid ${BORDER}` }}>
+                    Flask Type Usage
+                  </Typography>
+                  <Box sx={{ px: 2.5, py: 1.5 }}>
+                    <Stack gap={1.5}>
+                      {topFlaskTypes.slice(0, 10).map(([name, freq]) => (
+                        <Box key={name}>
+                          <Stack direction="row" justifyContent="space-between" sx={{ mb: 0.4 }}>
+                            <Typography variant="body2">{name}</Typography>
+                            <Typography variant="caption" sx={{ color: ORACLE_GOLD, fontWeight: 700 }}>
+                              {(freq * 100).toFixed(1)}%
+                            </Typography>
+                          </Stack>
+                          <LinearProgress
+                            variant="determinate"
+                            value={freq * 100}
+                            sx={{
+                              height: 4,
+                              borderRadius: 2,
+                              backgroundColor: alpha(ORACLE_GOLD, 0.1),
+                              '& .MuiLinearProgress-bar': { backgroundColor: ORACLE_GOLD },
+                            }}
+                          />
+                        </Box>
+                      ))}
+                    </Stack>
                   </Box>
                 </CardContent>
               </Card>

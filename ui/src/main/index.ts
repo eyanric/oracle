@@ -8,11 +8,17 @@ import { SettingsService } from './settings-service'
 log.transports.file.level = 'info'
 log.transports.console.level = 'info'
 
-// Keep Chromium session/cache files out of OneDrive-synced folders where file
-// locking can cause cache move/create failures on Windows.
-const sessionDataPath = join(app.getPath('temp'), 'oracle-electron-session')
-mkdirSync(sessionDataPath, { recursive: true })
-app.setPath('sessionData', sessionDataPath)
+// Keep Chromium user/session/cache files out of OneDrive-synced folders where
+// file locking can cause cache move/create failures on Windows.
+const userDataPath = join(app.getPath('appData'), 'oracle-desktop')
+mkdirSync(userDataPath, { recursive: true })
+app.setPath('userData', userDataPath)
+
+const runtimeCachePath = join(userDataPath, 'session-cache')
+mkdirSync(runtimeCachePath, { recursive: true })
+app.setPath('sessionData', runtimeCachePath)
+app.commandLine.appendSwitch('disk-cache-dir', runtimeCachePath)
+app.commandLine.appendSwitch('disable-gpu-shader-disk-cache')
 
 let mainWindow: BrowserWindow | null = null
 

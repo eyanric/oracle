@@ -96,59 +96,89 @@ class PoeNinjaScraper:
 
     # ── Public API ────────────────────────────────────────────────────────────
 
-    async def fetch_builds(self) -> list[BuildEntry]:
+    async def fetch_builds(self, limit: int = BUILD_CAP) -> list[BuildEntry]:
         """
         Fetch the first 100 builds matching `config.filters` from poe.ninja.
         Returns a list of BuildEntry objects (without PoB data yet).
         """
         cfg = self._config
         slug = league_to_slug(cfg.league, cfg.filters.mode)
-        url = self._build_url(slug)
-        cache_key = url_key(url + f"_cap{BUILD_CAP}")
+        url = self._build_url(slug, include_advanced=True)
+        cache_key = url_key(url + f"_cap{limit}")
 
         cached = await self._cache.get_json(cache_key)
-        if cached is not None:
+        if cached is not None and len(cached) > 0:
             log.info("poe.ninja: cache hit for %s (%d entries)", url, len(cached))
             return [BuildEntry(**e) for e in cached]
+        if cached is not None and len(cached) == 0:
+            log.warning("poe.ninja: ignoring stale empty cache entry for %s", url)
 
-        log.info("poe.ninja: scraping %s (cap=%d)", url, BUILD_CAP)
-        entries = await self._scrape_pages(url, BUILD_CAP)
+        log.info("poe.ninja: scraping %s (cap=%d)", url, limit)
+        entries = await self._scrape_pages(url, limit)
 
-        # Persist to cache
-        await self._cache.set_json(
-            cache_key,
-            [self._entry_to_dict(e) for e in entries],
-            ttl=cfg.cache_ttl,
-        )
-        log.info("poe.ninja: scraped %d builds, cached", len(entries))
+        if not entries and self._has_advanced_filters():
+            relaxed_url = self._build_url(slug, include_advanced=False)
+            log.warning(
+                "poe.ninja returned 0 rows for advanced filter query; retrying relaxed fetch: %s",
+                relaxed_url,
+            )
+            entries = await self._scrape_pages(relaxed_url, limit)
+
+        if entries:
+            await self._cache.set_json(
+                cache_key,
+                [self._entry_to_dict(e) for e in entries],
+                ttl=cfg.cache_ttl,
+            )
+            log.info("poe.ninja: scraped %d builds, cached", len(entries))
+        else:
+            log.warning("poe.ninja: scraped 0 builds; not caching empty result")
         return entries
 
     # ── Internals ─────────────────────────────────────────────────────────────
 
-    def _build_url(self, slug: str) -> str:
+    def _build_url(self, slug: str, *, include_advanced: bool) -> str:
         params: dict[str, str] = {}
         f = self._config.filters
         if f.class_name:
             params["class"] = f.class_name
         if f.skills:
             params["skills"] = "+".join(f.skills)
+        if include_advanced and f.support_gems:
+            params["support"] = "+".join(f.support_gems)
+        if include_advanced and f.items:
+            params["item"] = "+".join(f.items)
+        if include_advanced and f.passives:
+            params["passive"] = "+".join(f.passives)
+        if include_advanced and f.atlas:
+            params["atlas"] = "+".join(f.atlas)
+        if include_advanced and f.bandit:
+            params["bandit"] = f.bandit
+        if include_advanced and f.pantheon_major:
+            params["pantheon_major"] = f.pantheon_major
+        if include_advanced and f.pantheon_minor:
+            params["pantheon_minor"] = f.pantheon_minor
 
         search_parts: list[str] = []
-        if f.support_gems:
+        if f.class_name:
+            search_parts.append(f"class={f.class_name}")
+        if f.skills:
+            search_parts.append("skills=" + "+".join(f.skills))
+        if include_advanced and f.support_gems:
             search_parts.append("support=" + "+".join(f.support_gems))
-        if f.items:
+        if include_advanced and f.items:
             search_parts.append("item=" + "+".join(f.items))
-        if f.passives:
+        if include_advanced and f.passives:
             search_parts.append("passive=" + "+".join(f.passives))
-        if f.atlas:
+        if include_advanced and f.atlas:
             search_parts.append("atlas=" + "+".join(f.atlas))
-        if f.bandit:
+        if include_advanced and f.bandit:
             search_parts.append(f"bandit={f.bandit}")
-        if f.pantheon_major:
+        if include_advanced and f.pantheon_major:
             search_parts.append(f"pantheon_major={f.pantheon_major}")
-        if f.pantheon_minor:
+        if include_advanced and f.pantheon_minor:
             search_parts.append(f"pantheon_minor={f.pantheon_minor}")
-        if f.search:
+        if include_advanced and f.search:
             search_parts.append(f.search)
 
         if search_parts:
@@ -157,6 +187,19 @@ class PoeNinjaScraper:
         qs = "&".join(f"{k}={urllib.parse.quote(v)}" for k, v in params.items())
         base = f"{_BASE_URL}/poe1/builds/{slug}"
         return f"{base}?{qs}" if qs else base
+
+    def _has_advanced_filters(self) -> bool:
+        f = self._config.filters
+        return bool(
+            f.support_gems
+            or f.items
+            or f.passives
+            or f.atlas
+            or f.bandit
+            or f.pantheon_major
+            or f.pantheon_minor
+            or f.search
+        )
 
     async def _scrape_pages(self, url: str, limit: int) -> list[BuildEntry]:
         assert self._context

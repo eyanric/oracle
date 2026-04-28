@@ -38,7 +38,7 @@ _PASSIVE_THRESHOLD = 0.50
 # Minimum frequency to include a mod in the craft priority list
 _MOD_FREQ_THRESHOLD = 0.15
 
-_NUM_RE = re.compile(r"(?<![a-zA-Z%+])\d+\.?\d*(?![a-zA-Z%])")
+_NUM_RE = re.compile(r"[-+]?\d+\.?\d*")
 
 
 @dataclass
@@ -79,6 +79,8 @@ class PopulationStats:
     top_ascendancy_nodes: list[tuple[str, float]] = field(default_factory=list)
     # Top unique item choices per slot (all builds)
     top_items_by_slot: dict[str, list[tuple[str, float]]] = field(default_factory=dict)
+    # Flask base-type usage frequency (all builds), e.g. Quicksilver Flask
+    top_flask_types: list[tuple[str, float]] = field(default_factory=list)
     # Unique item modifier summaries per slot
     top_unique_item_mods_by_slot: dict[str, list[UniqueItemModSummary]] = field(default_factory=dict)
     # Rare/Magic base type frequency per slot (top-quartile)
@@ -342,6 +344,22 @@ class BuildAggregator:
                     (name, cnt / n) for name, cnt in counter.most_common(5)
                 ]
 
+        # Flask type frequencies (all builds), counting a type at most once per build
+        flask_counter: Counter[str] = Counter()
+        for b in all_builds:
+            build_flask_types: set[str] = set()
+            for slot, item in b.items.items():
+                if not slot.value.startswith("Flask"):
+                    continue
+                flask_type = _extract_flask_type(item)
+                if flask_type:
+                    build_flask_types.add(flask_type)
+            for flask_type in build_flask_types:
+                flask_counter[flask_type] += 1
+        top_flask_types = [
+            (name, cnt / n) for name, cnt in flask_counter.most_common(12)
+        ]
+
         # Rare/Magic base types per slot (top-quartile)
         top_rare_bases: dict[str, list[tuple[str, float]]] = {}
         top_n = max(len(top), 1)
@@ -398,6 +416,7 @@ class BuildAggregator:
             node_frequencies=node_freqs,
             top_ascendancy_nodes=top_asc,
             top_items_by_slot=top_items,
+            top_flask_types=top_flask_types,
             top_unique_item_mods_by_slot=top_unique_mods,
             top_rare_bases_by_slot=top_rare_bases,
             top_mods_by_slot=top_mods,
@@ -551,6 +570,20 @@ def _compute_mod_frequencies(builds: list[Build]) -> dict[str, list[ModFrequency
         result[slot_key] = freq_list[:25]  # cap at 25 mods per slot
 
     return result
+
+
+def _extract_flask_type(item: Item) -> str | None:
+    """Extract canonical flask base type, e.g. 'Quicksilver Flask'."""
+    for text in (item.base_type, item.name):
+        if not text:
+            continue
+        match = re.search(r"([A-Za-z][A-Za-z' -]* Flask)", text)
+        if match:
+            words = match.group(1).split()
+            if len(words) >= 2 and words[-1].lower() == "flask":
+                return f"{words[-2]} {words[-1]}"
+            return " ".join(words)
+    return None
 
 
 def _compute_unique_item_mod_summaries(builds: list[Build]) -> dict[str, list[UniqueItemModSummary]]:

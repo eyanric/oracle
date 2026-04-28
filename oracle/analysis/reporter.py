@@ -141,6 +141,12 @@ def render_population_stats(stats: PopulationStats) -> None:
         for name, pct in stats.top_ascendancy_nodes[:10]:
             console.print(f"  {name:<40} {pct:.1%}")
 
+    if stats.top_flask_types:
+        console.print("\n[bold]Top Flask Types[/bold]")
+        for name, pct in stats.top_flask_types[:10]:
+            bar = "█" * int(pct * 20) + "░" * (20 - int(pct * 20))
+            console.print(f"  {name:<30} {bar} {pct:.1%}")
+
     if stats.top_rare_bases_by_slot:
         console.print("\n[bold]Top Rare Bases by Slot (top-quartile)[/bold]")
         for slot, bases in sorted(stats.top_rare_bases_by_slot.items()):
@@ -213,6 +219,7 @@ def export_json(
             "top_skills": stats.top_skills,
             "top_ascendancy_nodes": stats.top_ascendancy_nodes,
             "top_items_by_slot": stats.top_items_by_slot,
+            "top_flask_types": stats.top_flask_types,
             "top_unique_item_mods_by_slot": {
                 slot: [
                     {

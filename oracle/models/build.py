@@ -39,6 +39,7 @@ class Build:
     passive_tree: Optional[PassiveTree] = None
     skills: Optional[SkillSetup] = None
     items: dict[ItemSlot, Item] = field(default_factory=dict)
+    equipped_item_names: list[str] = field(default_factory=list)
 
     # Stats computed from PoB XML
     surv_stats: Optional[SurvivabilityStats] = None

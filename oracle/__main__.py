@@ -51,6 +51,7 @@ if sys.stdout and hasattr(sys.stdout, 'reconfigure'):
 
 console = Console(highlight=False, emoji=False)
 BUILD_CAP = 100
+FILTERED_FETCH_MULTIPLIER = 5
 
 logging.basicConfig(
     level=logging.WARNING,
@@ -62,6 +63,19 @@ log = logging.getLogger("oracle")
 
 def _fmt_seconds(seconds: float) -> str:
     return f"{seconds:.1f}s"
+
+
+def _requires_extended_candidate_pool(filters: FilterConfig) -> bool:
+    return bool(
+        filters.support_gems
+        or filters.items
+        or filters.passives
+        or filters.atlas
+        or filters.bandit
+        or filters.pantheon_major
+        or filters.pantheon_minor
+        or filters.search
+    )
 
 
 def _build_filter_summary(cfg: OracleConfig) -> str:
@@ -189,19 +203,24 @@ async def _run_analyze(
         await cache.purge_expired(force=True)
 
     builds: list[Build] = []
-    limit = BUILD_CAP
+    target_limit = BUILD_CAP
+    collect_limit = target_limit * FILTERED_FETCH_MULTIPLIER if _requires_extended_candidate_pool(cfg.filters) else target_limit
 
     try:
         console.print(f"[cyan]Run config: {_build_filter_summary(cfg)}[/cyan]")
+        if collect_limit > target_limit:
+            console.print(
+                f"[cyan]Advanced filters enabled: collecting up to {collect_limit} candidates "
+                f"to preserve up to {target_limit} fully filtered builds.[/cyan]"
+            )
 
         collect_started = time.perf_counter()
         console.print("[yellow]Collecting builds from poe.ninja…[/yellow]")
-        builds = await _collect_from_poeninja(cfg, cache)
-        print(f"PROGRESS:collect:{len(builds)}/{limit}", flush=True)
+        builds = await _collect_from_poeninja(cfg, cache, collect_limit)
+        print(f"PROGRESS:collect:{len(builds)}/{collect_limit}", flush=True)
 
         if not builds:
-            console.print("[red]No builds collected. Check filters and league name.[/red]")
-            sys.exit(1)
+            console.print("[yellow]No builds collected. Proceeding with empty result set.[/yellow]")
 
         console.print(
             f"[green]Collected {len(builds)} builds in {_fmt_seconds(time.perf_counter() - collect_started)}.[/green]"
@@ -229,7 +248,7 @@ async def _run_analyze(
         console.print(f"[green]Enriched {enriched}/{len(builds)} builds with item data.[/green]")
         print(f"PROGRESS:pob:{enriched}/{len(builds)}", flush=True)
 
-        if cfg.mcp.enabled and cfg.mcp.require_for_scoring:
+        if builds and cfg.mcp.enabled and cfg.mcp.require_for_scoring:
             mcp_builds = [b for b in builds if b.mcp_enriched]
             if mcp_builds:
                 console.print(
@@ -258,8 +277,14 @@ async def _run_analyze(
             )
 
         if not builds:
-            console.print("[red]No builds remain after applying filters.[/red]")
-            sys.exit(1)
+            console.print("[yellow]No builds remain after applying filters. Producing empty result set.[/yellow]")
+
+        if len(builds) > target_limit:
+            before_trim = len(builds)
+            builds = builds[:target_limit]
+            console.print(
+                f"[cyan]Trimmed filtered set: {before_trim} -> {len(builds)} builds for scoring cap.[/cyan]"
+            )
 
     finally:
         await cache.close()
@@ -310,9 +335,9 @@ async def _run_analyze(
     )
 
 
-async def _collect_from_poeninja(cfg: OracleConfig, cache: Cache) -> list[Build]:
+async def _collect_from_poeninja(cfg: OracleConfig, cache: Cache, limit: int = BUILD_CAP) -> list[Build]:
     async with PoeNinjaScraper(cfg, cache) as scraper:
-        entries = await scraper.fetch_builds()
+        entries = await scraper.fetch_builds(limit=limit)
     return [Build(entry=e) for e in entries]
 
 
@@ -422,6 +447,7 @@ async def _enrich_with_pob(
             build.skills = parser.parse_skills()
             build.passive_tree = parser.parse_passive_tree()
             build.items = parser.parse_items()
+            build.equipped_item_names = parser.parse_equipped_item_names()
             structure_parsed += 1
             if not build.mcp_enriched:
                 build.surv_stats = parser.parse_survivability()
@@ -518,6 +544,7 @@ def report(input_file: str, top: int) -> None:
         top_skills=pop.get("top_skills", []),
         top_ascendancy_nodes=pop.get("top_ascendancy_nodes", []),
         top_items_by_slot=pop.get("top_items_by_slot", {}),
+        top_flask_types=pop.get("top_flask_types", []),
     )
 
     opt = OptimalBuild(
@@ -552,8 +579,27 @@ def _default_out_path(cfg: OracleConfig, ext: str) -> Path:
     return Path("results") / f"{'_'.join(parts)}.{ext}"
 
 
-def _normalize_terms(values: Iterable[str]) -> list[str]:
-    return [v.strip().lower() for v in values if v and v.strip()]
+def _normalize_terms(values: object) -> list[str]:
+    if values is None:
+        return []
+    if isinstance(values, str):
+        cleaned = values.strip().lower()
+        return [cleaned] if cleaned else []
+
+    try:
+        iterable: Iterable[object] = values  # type: ignore[assignment]
+    except TypeError:
+        cleaned = str(values).strip().lower()
+        return [cleaned] if cleaned else []
+
+    terms: list[str] = []
+    for value in iterable:
+        if value is None:
+            continue
+        cleaned = str(value).strip().lower()
+        if cleaned:
+            terms.append(cleaned)
+    return terms
 
 
 def _contains_all_terms(corpus: Iterable[str], terms: list[str]) -> bool:
@@ -577,7 +623,8 @@ def _apply_local_filters(builds: list[Build], filters: FilterConfig) -> list[Bui
     unverifiable_supports = 0
     unverifiable_items = 0
     for build in builds:
-        if class_filter and build.entry.character_class.strip().lower() != class_filter:
+        build_class = (getattr(build.entry, "character_class", "") or "").strip().lower()
+        if class_filter and build_class != class_filter:
             continue
 
         if skill_terms:
@@ -597,10 +644,16 @@ def _apply_local_filters(builds: list[Build], filters: FilterConfig) -> list[Bui
                     continue
 
         if item_terms:
-            if not build.items:
+            if not build.items and not build.equipped_item_names:
                 unverifiable_items += 1
             else:
-                item_names = [item.name for item in build.items.values()]
+                item_names: list[str] = []
+                for item in build.items.values():
+                    if item.name:
+                        item_names.append(item.name)
+                    if item.base_type:
+                        item_names.append(item.base_type)
+                item_names.extend(build.equipped_item_names)
                 if item_names and not _contains_all_terms(item_names, item_terms):
                     continue
 
