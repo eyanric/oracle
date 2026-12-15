@@ -1,5 +1,9 @@
 # ORACLE — Optimal Ranking Algorithm for Character and League Evaluation
 
+Status: no commits since 2026-04-21 (`main`). Later work is on the `copilot/analysis-iteration`
+branch (last commit 2026-05-13), which changes the CLI, collector, parser and aggregator and stops
+tracking generated files; this README describes `main`.
+
 A Path of Exile build analysis engine that scrapes **poe.ninja** ladder data, runs **Path of Building MCP** as the primary analysis/scoring engine, and produces statistically optimal build recommendations.
 
 ---
@@ -11,7 +15,7 @@ A Path of Exile build analysis engine that scrapes **poe.ninja** ladder data, ru
 3. **Structure fallback** — Parses PoB XML for items, passive IDs, and skill links used by consensus aggregation
 4. **Score** — Evaluates every build across weighted metrics (survivability, DPS, speed, consistency) with MCP validation/tree-quality influence
 5. **Aggregate** — Synthesizes the data into a recommended "optimal" build featuring the most-common high-scoring choices for each slot
-6. **Report** — Outputs a ranked leaderboard, stat heatmaps, and an exportable PoB template
+6. **Report** — Prints a ranked leaderboard, the optimal build and population stats to the terminal, or exports JSON (including a passive-node frequency heatmap) or CSV
 
 ---
 
@@ -34,37 +38,53 @@ In Path of Exile lore, **Oracles** are seers who perceive hidden truths — an a
 
 ```bash
 # Install (Python 3.11+)
-pip install -e .
+pip install -e .            # add ".[dev]" for pytest, ruff, pyright
 
 # Install Playwright browsers
 playwright install chromium
+
+# Build the bundled pob-mcp server (needs Node.js); ORACLE runs pob-mcp/build/index.js
+cd pob-mcp && npm install && npm run build && cd ..
 
 # Analyze top Righteous Fire Chieftain builds in Mirage league
 oracle analyze \
   --league "Mirage" \
   --class "Chieftain" \
   --skill "Righteous Fire" \
-  --output results/rf_chieftain.json
+  --output json --out-file results/rf_chieftain.json
 ```
+
+### Commands
+
+| Command | What it does |
+|---|---|
+| `oracle analyze` | Collect, score and rank builds. Filters: `--league`, `--class`, `--skill`, `--support`, `--item`, `--passive`, `--atlas` (repeatable where plural), `--bandit`, `--pantheon-major`, `--pantheon-minor`, `--search`. Output: `--output terminal\|json\|csv` (default `terminal`), `--out-file` (default `results/<league>_<class>_<skill>.<ext>`), `--no-cache`. |
+| `oracle filters [--league L] [--no-cache]` | Print, as JSON, the unique item names poe.ninja's economy data lists for the league (for item filters). |
+| `oracle report --input FILE [--top N]` | Re-render a JSON report produced by `analyze --output json`. |
+| `oracle cache stats` / `oracle cache clear` | Inspect or clear the SQLite cache. |
+
+Global options: `--config/-c PATH` (default `oracle_config.toml`) and `--verbose/-v`.
 
 ---
 
 ## Configuration
 
-Create `oracle_config.toml` (or use CLI flags):
+Create `oracle_config.toml` (or use CLI flags, which override it). The keys below are ones
+`oracle/config.py` reads; the filter values are examples, the rest are defaults. Note that the
+committed example `oracle_config.toml` uses `character_class`, `cache_path` and `results_dir`, which
+the loader does not read; use `class` for the class filter.
 
 ```toml
 [oracle]
 league       = "Mirage"
 # Poe.ninja first page sample is capped at 100 builds.
-output_dir   = "results"
 cache_ttl    = 3600         # Seconds to cache fetched data
 
 [filters]
 class        = "Chieftain"
 skills       = ["Righteous Fire"]
 min_level    = 90
-mode         = "exp"        # exp | hc | ssf | hcssf
+mode         = "exp"        # exp | hc | ssf | hcssf | ruthless
 
 [metrics.weights]
 survivability = 0.40        # EHP + defensive layers
@@ -78,14 +98,19 @@ pool_size = 4
 require_for_scoring = true  # only score builds successfully enriched by MCP
 
 [output]
-format        = "json"      # json | csv | text
-top_n         = 10          # Show top N builds in report
-show_heatmap  = true        # Passive tree node frequency heatmap
+top_n         = 10          # Rows in the terminal leaderboard
 ```
+
+Environment overrides: `ORACLE_LEAGUE`, `ORACLE_CACHE_TTL`, `ORACLE_HEADLESS`,
+`ORACLE_MCP_ENABLED`, `ORACLE_MCP_POOL_SIZE`, `ORACLE_GGG_CLIENT_ID`, `ORACLE_GGG_CLIENT_SECRET`.
 
 ---
 
 ## Architecture
+
+The repo holds the Python package (`oracle/`), a bundled copy of the `pob-mcp` Node server
+(`pob-mcp/`, GPL-3.0, its own README), an Electron + React desktop front end that runs the CLI
+(`ui/`), and helper scripts (`scripts/`).
 
 ```
 oracle/
@@ -158,8 +183,8 @@ oracle/
 ## Build Optimization Output
 
 The "optimal build" synthesizes the most common high-scoring choices:
-- **Passive tree**: Nodes taken by >50% of top-quartile builds
-- **Skill gems**: Highest-frequency gem combinations in top-quartile
+- **Passive tree**: Nodes taken by at least 50% of top-quartile builds
+- **Skill gems and items**: Choices used by at least 40% of top-quartile builds
 - **Item slots**: Most-used uniques and the best effective rare archetypes
 - **Ascendancy**: Most popular notable path
 
@@ -168,12 +193,14 @@ The "optimal build" synthesizes the most common high-scoring choices:
 ## Prerequisites
 
 - Python 3.11+
-- Node.js (for Playwright)
+- Node.js (to build and run `pob-mcp`; ORACLE looks for `node` on `PATH`, then `NVM_HOME`)
 - `playwright install chromium`
 
 ---
 
 ## Status
+
+Module status as recorded in the original README (not re-tested for this refresh):
 
 | Module | Status |
 |--------|--------|
